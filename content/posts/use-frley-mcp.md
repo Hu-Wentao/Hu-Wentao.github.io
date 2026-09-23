@@ -9,6 +9,8 @@ draft: false
 
 日常任务都不用消耗额度. 而高频编程任务可以通过GPT Work来使用, 没有限流, 原地起飞.
 
+开源仓库: [FrelyHQ/frely-cli](https://github.com/FrelyHQ/frely-cli) (Apache-2.0, 文档支持中英文).
+
 ## 3步搞定, 让网页ChatGPT变成 ‘网页Codex’
 
 ### 1.安装CLI并获取MCP链接
@@ -76,3 +78,5 @@ frely mcp url
 
 连接失败运行 `frely doctor --mcp`; 
 授权到期(默认90天授权一次, 最长180天)运行 `frely mcp renew` 并重新批准.
+
+开源仓库: [github.com/FrelyHQ/frely-cli](https://github.com/FrelyHQ/frely-cli) (Apache-2.0, README 有中英双语)
