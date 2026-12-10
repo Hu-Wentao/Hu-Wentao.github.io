@@ -1,6 +1,4 @@
 .project-showcase { margin-block: 0 2.25rem; }
-.project-showcase-heading { margin-block-end: .85rem; }
-.project-showcase-heading h2 { margin: 0; font-size: 1.1rem; }
 .project-showcase .project-showcase-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -39,8 +37,7 @@
   border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
   background: var(--tertiary);
 }
-.project-showcase .project-showcase-link h2,
-.project-showcase .project-showcase-link h3 {
+.project-showcase .project-showcase-link h2 {
   margin: 0;
   padding: .8rem .85rem .35rem;
   font-size: 1rem;
@@ -53,4 +50,43 @@
   line-height: 1.5;
   font-size: .875rem;
   color: var(--secondary);
+}
+
+.project-index { margin-block: 0 1.75rem; }
+.project-index h2 {
+  margin: 0 0 .4rem;
+  color: var(--secondary);
+  font-size: .9rem;
+  line-height: 1.4;
+}
+.project-index .project-index-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.project-index .project-index-list li { margin: 0; }
+.project-index .project-index-link {
+  display: grid;
+  grid-template-columns: clamp(6rem, 26vw, 9.25rem) minmax(0, 1fr);
+  align-items: baseline;
+  gap: .65rem;
+  padding-block: .35rem;
+  color: var(--primary);
+  line-height: 1.5;
+  font-size: .9rem;
+  box-shadow: none;
+}
+.project-index-name { font-weight: 600; }
+.project-index-description { color: var(--secondary); }
+.project-index-link:is(:hover, :focus-visible) .project-index-name {
+  color: var(--reading-accent, currentColor);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.project-index .project-index-link:focus-visible {
+  outline: 2px solid var(--reading-accent, currentColor);
+  outline-offset: 3px;
+}
+@media (pointer: coarse) {
+  .project-index .project-index-link { min-height: 44px; }
 }
