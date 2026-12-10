@@ -1,0 +1,56 @@
+.project-showcase { margin-block: 0 2.25rem; }
+.project-showcase-heading { margin-block-end: .85rem; }
+.project-showcase-heading h2 { margin: 0; font-size: 1.1rem; }
+.project-showcase .project-showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: .9rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 680px) {
+  .project-showcase .project-showcase-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.project-showcase .project-showcase-card {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--entry);
+}
+.project-showcase .project-showcase-link {
+  display: block;
+  color: var(--primary);
+  box-shadow: none;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.project-showcase .project-showcase-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.project-showcase .project-showcase-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  margin: 0;
+  border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+  background: var(--tertiary);
+}
+.project-showcase .project-showcase-link h2,
+.project-showcase .project-showcase-link h3 {
+  margin: 0;
+  padding: .8rem .85rem .35rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.project-showcase-link:is(:hover, :focus-visible) .project-showcase-arrow { color: var(--reading-accent, currentColor); }
+.project-showcase .project-showcase-card p {
+  margin: 0;
+  padding: 0 .85rem .8rem;
+  line-height: 1.5;
+  font-size: .875rem;
+  color: var(--secondary);
+}

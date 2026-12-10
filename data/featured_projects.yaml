@@ -1,0 +1,31 @@
+items:
+  - id: bird-hands
+    url: https://birdhands.frely.cloud/
+    zh:
+      title: Bird Hands
+      description: 给鸟照加上一双小手，做成可以分享的 GIF。
+      alt: Bird Hands 的网页工具与鸟照示例
+    en:
+      title: Bird Hands
+      description: Give a bird photo a pair of little hands and turn it into a GIF.
+      alt: The Bird Hands web tool with a sample bird photo
+  - id: deadfall
+    url: https://deadfall.wyatt.hu/
+    zh:
+      title: 逆潮夺城
+      description: 在尸潮中搜刮、升级，决定什么时候撤离。
+      alt: 逆潮夺城的游戏画面
+    en:
+      title: Against the Tide
+      description: Scavenge, upgrade, and decide when to extract as the horde closes in.
+      alt: A screenshot of Against the Tide
+  - id: zenquant
+    page: /projects/zenquant
+    zh:
+      title: ZenQuant
+      description: 在一张图里叠加行情、试写公式，检验自己的市场想法。
+      alt: ZenQuant 的行情研究图表
+    en:
+      title: ZenQuant
+      description: Overlay markets and try out formulas to test your own market ideas.
+      alt: A market research chart in ZenQuant

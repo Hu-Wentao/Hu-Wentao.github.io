@@ -1,0 +1,25 @@
+{{- $en := eq .Page.Language.Lang "en" -}}
+{{- $isHome := .Page.IsHome -}}
+<section class="project-showcase" aria-label="{{ cond $en "Selected projects" "精选作品" }}">
+  {{- if $isHome }}
+  <header class="project-showcase-heading">
+    <h2>{{ if $en }}Selected projects{{ else }}精选作品{{ end }}</h2>
+  </header>
+  {{- end }}
+  <ul class="project-showcase-grid" role="list">
+    {{- range site.Data.featured_projects.items }}
+    {{- $copy := cond $en .en .zh -}}
+    {{- $link := .url -}}
+    {{- with .page -}}
+      {{- $link = (site.GetPage .).RelPermalink -}}
+    {{- end }}
+    <li class="project-showcase-card">
+      <a class="project-showcase-link" href="{{ $link }}" aria-label="{{ $copy.title }}">
+        <img src="{{ printf "images/projects/%s.webp" .id | relURL }}" width="720" height="450" alt="{{ $copy.alt }}" loading="lazy" decoding="async">
+        <h{{ if $isHome }}3{{ else }}2{{ end }}>{{ $copy.title }} <span class="project-showcase-arrow" aria-hidden="true">{{ if .url }}↗{{ else }}→{{ end }}</span></h{{ if $isHome }}3{{ else }}2{{ end }}>
+      </a>
+      <p>{{ $copy.description }}</p>
+    </li>
+    {{- end }}
+  </ul>
+</section>
