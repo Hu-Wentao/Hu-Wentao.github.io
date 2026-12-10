@@ -6,12 +6,10 @@
     overflow: hidden;
     background: var(--entry);
     background:
-        radial-gradient(circle at 92% 12%, color-mix(in srgb, var(--primary) 7%, transparent) 0 10%, transparent 10.5%),
-        linear-gradient(145deg, var(--entry), color-mix(in srgb, var(--entry) 88%, var(--tertiary)));
+        linear-gradient(145deg, var(--entry), color-mix(in srgb, var(--entry) 96%, var(--reading-accent)));
     border: 1px solid var(--border);
-    border: 1px solid color-mix(in srgb, var(--border) 72%, var(--primary));
     border-radius: 24px;
-    box-shadow: 0 16px 48px rgb(0 0 0 / 6%);
+    box-shadow: 0 10px 32px rgb(0 0 0 / 4%);
     isolation: isolate;
     transition:
         border-color 0.18s ease,
@@ -34,17 +32,9 @@
     letter-spacing: 0.08em;
 }
 
-.first-entry::after {
-    position: absolute;
-    right: -72px;
-    bottom: -108px;
-    z-index: -1;
-    width: 240px;
-    height: 240px;
-    background: rgb(128 128 128 / 5%);
-    background: color-mix(in srgb, var(--primary) 4%, transparent);
-    border-radius: 50%;
-    content: "";
+html[lang^="en"] .first-entry::before {
+    content: "Latest article";
+    letter-spacing: 0.04em;
 }
 
 .first-entry .entry-header,
@@ -69,7 +59,7 @@
 .first-entry:hover {
     border-color: var(--secondary);
     border-color: color-mix(in srgb, var(--border) 45%, var(--primary));
-    box-shadow: 0 20px 56px rgb(0 0 0 / 9%);
+    box-shadow: 0 12px 32px rgb(0 0 0 / 7%);
     transform: translateY(-2px);
 }
 

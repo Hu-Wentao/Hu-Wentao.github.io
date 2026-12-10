@@ -1,0 +1,61 @@
+/* A single accent for orientation and feedback in both themes. */
+:root { --reading-accent: #16685e; }
+:root[data-theme="dark"] { --reading-accent: #88d8c5; }
+
+.nav a:focus-visible, .reading-copy:focus-visible, .entry-link:focus-visible {
+    outline: 2px solid var(--reading-accent);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+#menu a {
+    text-underline-offset: 0.42em;
+    text-decoration-thickness: 1px;
+    text-decoration-color: transparent;
+    transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+#menu a[aria-current="page"], #menu a:focus-visible { color: var(--reading-accent); }
+#menu .active { border-bottom-color: var(--reading-accent); }
+.first-entry:focus-within, .post-entry:focus-within {
+    outline: 2px solid var(--reading-accent);
+    outline-offset: 3px;
+}
+.post-content { line-height: 1.83; }
+.post-content a:not(.anchor) { text-underline-offset: 0.2em; }
+.post-content :is(h2, h3, h4)[id] { scroll-margin-top: 3rem; }
+
+.reading-progress {
+    position: fixed;
+    z-index: 110;
+    inset: 0 0 auto;
+    height: 2px;
+    background: var(--reading-accent);
+    pointer-events: none;
+    transform: scaleX(var(--reading-progress, 0));
+    transform-origin: left center;
+}
+
+.reading-copy {
+    display: inline-flex;
+    min-height: 32px;
+    align-items: center;
+    gap: 6px;
+    margin-inline-start: 0.8rem;
+    color: var(--secondary);
+    font-size: 0.875rem;
+    text-align: start;
+}
+.reading-copy svg { width: 15px; height: 15px; flex: none; }
+.reading-copy[data-copied="true"], .reading-copy:focus-visible { color: var(--reading-accent); }
+@media (hover: hover) and (pointer: fine) {
+    .nav a:hover, .reading-copy:hover { color: var(--reading-accent); }
+    #menu a:hover { text-decoration-line: underline; text-decoration-color: currentColor; }
+}
+@media (pointer: coarse) {
+    .reading-copy { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto !important; }
+    #menu a { transition: none; }
+    .first-entry:hover, .first-entry ~ .post-entry:hover { transform: none; }
+}

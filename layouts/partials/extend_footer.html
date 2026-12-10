@@ -66,3 +66,10 @@
 <script src="{{ $articleRail.RelPermalink }}" integrity="{{ $articleRail.Data.Integrity }}"></script>
 {{- end }}
 {{- end }}
+
+{{- if .IsPage }}
+{{- with resources.Get "js/reading-polish.js" }}
+{{- $readingPolish := . | minify | fingerprint }}
+<script defer src="{{ $readingPolish.RelPermalink }}" integrity="{{ $readingPolish.Data.Integrity }}"></script>
+{{- end }}
+{{- end }}
