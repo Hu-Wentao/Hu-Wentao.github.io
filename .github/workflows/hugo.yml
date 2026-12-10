@@ -48,10 +48,8 @@ jobs:
           node-version-file: .nvmrc
       - name: Build with Hugo
         run: |
-          hugo \
-            --gc \
-            --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+          # Keep navigation and canonical URLs on the HTTPS baseURL in hugo.toml.
+          hugo --gc --minify
       - name: Build Slidev decks
         run: |
           if [[ ! -d slides ]]; then
