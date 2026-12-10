@@ -1,6 +1,6 @@
 ---
-title: Projects
-description: Small tools, games, and research software I build.
+title: Works
+description: Tools and games I build, plus technical topics I write about.
 ---
 
 {{< featured-projects >}}

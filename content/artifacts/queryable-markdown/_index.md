@@ -1,6 +1,8 @@
 ---
 title: "Queryable Markdown 技能"
 description: "Queryable Markdown 技能的介绍、使用方法和迭代更新。"
+title_en: "Queryable Markdown"
+description_en: "Design notes, tutorials, and updates for the Queryable Markdown skill."
 summary: "汇集 Queryable Markdown 技能的介绍、使用方法和迭代更新。"
 ---
 

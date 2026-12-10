@@ -37,7 +37,7 @@ theme = 'PaperMod'
 
         [[languages.en.menus.main]]
             identifier = 'projects'
-            name = 'Projects'
+            name = 'Works'
             pageRef = '/projects'
             weight = 25
 
@@ -70,11 +70,6 @@ theme = 'PaperMod'
         name = "文章"
         url = "/posts"
         weight = 10
-    [[menu.main]]
-        identifier = "artifacts"
-        name = "制品"
-        url = "/artifacts"
-        weight = 15
     [[menu.main]]
         identifier = "tags"
         name = "标签"

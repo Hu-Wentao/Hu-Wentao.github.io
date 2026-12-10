@@ -1,37 +1,22 @@
-{{- define "main" }}
-
-<header class="page-header artifact-index-header">
-  {{- partial "breadcrumbs.html" . }}
-  <h1>{{ .Title }}</h1>
-  {{- with .Description }}
-  <div class="post-description">{{ . | markdownify }}</div>
-  {{- end }}
-</header>
-
-{{- with .Content }}
-<div class="post-content artifact-index-intro">
-  {{- . }}
-</div>
-{{- end }}
-
-<section class="artifact-grid" aria-label="制品列表">
-  {{- range .Data.Terms.ByCount }}
-  {{- $count := .Count }}
-  {{- with .Page }}
-  <article class="artifact-card">
-    <a href="{{ .RelPermalink }}" aria-label="打开制品：{{ .LinkTitle | plainify }}">
-      <span class="artifact-card-kind">Artifact</span>
-      <h2>{{ .LinkTitle }}</h2>
-      {{- with .Description }}
-      <p>{{ . | plainify }}</p>
-      {{- else }}
-      <p>{{ .Summary | plainify }}</p>
-      {{- end }}
-      <span class="artifact-card-count">{{ $count }} 篇文章</span>
-    </a>
-  </article>
-  {{- end }}
-  {{- end }}
-</section>
-
-{{- end }}
+{{- $target := (.Site.GetPage "/projects").RelPermalink -}}
+{{- $en := eq .Language.Lang "en" -}}
+<!doctype html>
+<html lang="{{ .Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ cond $en "Works" "作品" }}</title>
+  <link rel="canonical" href="{{ (.Site.GetPage "/projects").Permalink }}">
+  <noscript><meta http-equiv="refresh" content="0; url={{ $target }}#technical-topics"></noscript>
+</head>
+<body>
+  <p><a id="works-redirect" href="{{ $target }}#technical-topics">{{ cond $en "Continue to Technical Topics" "前往作品页的技术专题" }}</a></p>
+  <script>
+    const target = new URL(document.getElementById('works-redirect').href);
+    target.search = location.search;
+    if (location.hash) target.hash = location.hash;
+    location.replace(target.href);
+  </script>
+</body>
+</html>

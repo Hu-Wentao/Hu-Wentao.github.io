@@ -1,8 +1,10 @@
 {{- $en := eq .Page.Language.Lang "en" -}}
 {{- $isHome := .Page.IsHome -}}
-<section class="{{ if $isHome }}project-index{{ else }}project-showcase{{ end }}" aria-label="{{ if $isHome }}{{ cond $en "Projects" "作品" }}{{ else }}{{ cond $en "Selected projects" "精选作品" }}{{ end }}">
+<section class="{{ if $isHome }}project-index{{ else }}project-showcase{{ end }}"{{ if $isHome }} aria-label="{{ cond $en "Works" "作品" }}"{{ else }} id="apps-games" aria-labelledby="apps-games-title"{{ end }}>
   {{- if $isHome }}
-  <h2>{{ cond $en "Projects" "作品" }}</h2>
+  <h2>{{ cond $en "Works" "作品" }}</h2>
+  {{- else }}
+  <h2 id="apps-games-title">{{ cond $en "Apps & Games" "应用与游戏" }}</h2>
   {{- end }}
   <ul class="{{ if $isHome }}project-index-list{{ else }}project-showcase-grid{{ end }}" role="list">
     {{- range site.Data.featured_projects.items }}
@@ -22,7 +24,7 @@
     <li class="project-showcase-card">
       <a class="project-showcase-link" href="{{ $link }}" aria-label="{{ $copy.title }}">
         <img src="{{ printf "images/projects/%s.webp" .id | relURL }}" width="720" height="450" alt="{{ $copy.alt }}" loading="lazy" decoding="async">
-        <h2>{{ $copy.title }} <span class="project-showcase-arrow" aria-hidden="true">{{ if .url }}↗{{ else }}→{{ end }}</span></h2>
+        <h3>{{ $copy.title }} <span class="project-showcase-arrow" aria-hidden="true">{{ if .url }}↗{{ else }}→{{ end }}</span></h3>
       </a>
       <p>{{ $copy.description }}</p>
     </li>

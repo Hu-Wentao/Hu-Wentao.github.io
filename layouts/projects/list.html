@@ -1,7 +1,35 @@
 {{ define "main" }}
+{{- $en := eq .Language.Lang "en" -}}
 <header class="page-header">
   <h1>{{ .Title }}</h1>
   <p class="post-description">{{ .Description }}</p>
 </header>
 {{ .Content }}
+{{- $topics := slice }}
+{{- range site.Sites }}
+  {{- if eq .Language.Lang "zh" }}
+    {{- with .GetPage "/artifacts" }}
+      {{- $topics = .Data.Terms.Alphabetical }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- with $topics }}
+<section id="technical-topics" class="works-topics" aria-labelledby="technical-topics-title">
+  <h2 id="technical-topics-title">{{ cond $en "Technical Topics" "技术专题" }}</h2>
+  <ul role="list">
+    {{- range . }}
+    {{- $count := .Count }}
+    {{- with .Page }}
+    <li>
+      <a href="{{ .RelPermalink }}" {{ if $en }}hreflang="zh"{{ end }}>
+        <span>{{ if $en }}{{ .Params.title_en | default .LinkTitle }}{{ else }}{{ .LinkTitle }}{{ end }}</span>
+        <small>{{ if $en }}{{ $count }} {{ cond (eq $count 1) "article" "articles" }} · Chinese{{ else }}{{ $count }} 篇文章{{ end }}</small>
+      </a>
+      <p{{ if and $en (not .Params.description_en) }} lang="zh"{{ end }}>{{ if $en }}{{ .Params.description_en | default .Description }}{{ else }}{{ .Description }}{{ end }}</p>
+    </li>
+    {{- end }}
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
 {{ end }}
