@@ -19,13 +19,3 @@ items:
       title: Against the Tide
       description: Scavenge, upgrade, and decide when to extract as the horde closes in.
       alt: A screenshot of Against the Tide
-  - id: zenquant
-    page: /projects/zenquant
-    zh:
-      title: ZenQuant
-      description: 在一张图里叠加行情、试写公式，检验自己的市场想法。
-      alt: ZenQuant 的行情研究图表
-    en:
-      title: ZenQuant
-      description: Overlay markets and try out formulas to test your own market ideas.
-      alt: A market research chart in ZenQuant
