@@ -15,7 +15,7 @@
 {{- end }}
 {{- with $topics }}
 <section id="technical-topics" class="works-topics" aria-labelledby="technical-topics-title">
-  <h2 id="technical-topics-title">{{ cond $en "Technical Topics" "技术专题" }}</h2>
+  <h2 id="technical-topics-title">{{ cond $en "Columns" "专栏" }}</h2>
   <ul role="list">
     {{- range . }}
     {{- $count := .Count }}

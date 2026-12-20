@@ -121,3 +121,44 @@
 @media (pointer: coarse) {
   .works-topics li > a { min-height: 44px; align-content: center; }
 }
+
+.works-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: 0 0 1rem;
+}
+.works-filter button {
+  font: inherit;
+  font-size: .875rem;
+  line-height: 1.4;
+  padding: .3rem .8rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--entry);
+  color: var(--secondary);
+  cursor: pointer;
+}
+.works-filter button:hover { color: var(--primary); }
+.works-filter button[aria-pressed="true"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--theme);
+  font-weight: 600;
+}
+.works-filter button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+@media (pointer: coarse) {
+  .works-filter button { min-height: 44px; padding-inline: 1rem; }
+}
+.project-showcase .project-showcase-card[hidden],
+.project-showcase [data-works-grid][hidden],
+#apps-games-title[hidden],
+.works-topics[hidden] { display: none; }
+.project-showcase .project-showcase-cat {
+  margin-top: -.55rem;
+  font-size: .75rem;
+  letter-spacing: .04em;
+}

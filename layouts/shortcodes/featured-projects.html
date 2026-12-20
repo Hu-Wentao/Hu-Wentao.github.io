@@ -1,12 +1,18 @@
 {{- $en := eq .Page.Language.Lang "en" -}}
 {{- $isHome := .Page.IsHome -}}
-<section class="{{ if $isHome }}project-index{{ else }}project-showcase{{ end }}"{{ if $isHome }} aria-label="{{ cond $en "Works" "作品" }}"{{ else }} id="apps-games" aria-labelledby="apps-games-title"{{ end }}>
+<section class="{{ if $isHome }}project-index{{ else }}project-showcase{{ end }}"{{ if $isHome }} aria-label="{{ cond $en "Works" "作品" }}"{{ else }} id="apps-games" aria-labelledby="apps-games-title" data-works-showcase{{ end }}>
   {{- if $isHome }}
   <h2>{{ cond $en "Works" "作品" }}</h2>
   {{- else }}
   <h2 id="apps-games-title">{{ cond $en "Apps & Games" "应用与游戏" }}</h2>
+  <nav class="works-filter" aria-label="{{ cond $en "Filter works by category" "按分类筛选作品" }}">
+    <button type="button" data-works-cat="all" aria-pressed="true">{{ cond $en "All" "全部" }}</button>
+    <button type="button" data-works-cat="games" aria-pressed="false">{{ cond $en "Games" "游戏" }}</button>
+    <button type="button" data-works-cat="apps" aria-pressed="false">{{ cond $en "Apps" "应用" }}</button>
+    <button type="button" data-works-cat="columns" aria-pressed="false">{{ cond $en "Columns" "专栏" }}</button>
+  </nav>
   {{- end }}
-  <ul class="{{ if $isHome }}project-index-list{{ else }}project-showcase-grid{{ end }}" role="list">
+  <ul class="{{ if $isHome }}project-index-list{{ else }}project-showcase-grid{{ end }}" role="list"{{ if not $isHome }} data-works-grid{{ end }}>
     {{- range site.Data.featured_projects.items }}
     {{- $copy := cond $en .en .zh -}}
     {{- $link := .url -}}
@@ -21,14 +27,55 @@
       </a>
     </li>
     {{- else }}
-    <li class="project-showcase-card">
+    <li class="project-showcase-card" data-works-category="{{ .category | default "apps" }}">
       <a class="project-showcase-link" href="{{ $link }}" aria-label="{{ $copy.title }}">
         <img src="{{ printf "images/projects/%s.webp" .id | relURL }}" width="720" height="450" alt="{{ $copy.alt }}" loading="lazy" decoding="async">
         <h3>{{ $copy.title }} <span class="project-showcase-arrow" aria-hidden="true">{{ if .url }}↗{{ else }}→{{ end }}</span></h3>
       </a>
       <p>{{ $copy.description }}</p>
+      <p class="project-showcase-cat">{{ if eq .category "games" }}{{ cond $en "Game" "游戏" }}{{ else }}{{ cond $en "App" "应用" }}{{ end }}</p>
     </li>
     {{- end }}
     {{- end }}
   </ul>
 </section>
+{{- if not $isHome }}
+<script>
+(function () {
+  var cats = ["all", "games", "apps", "columns"];
+  var buttons = document.querySelectorAll("[data-works-cat]");
+  var cards = document.querySelectorAll("[data-works-category]");
+  var grid = document.querySelector("[data-works-grid]");
+  var heading = document.getElementById("apps-games-title");
+  var topics = null;
+  function apply(cat, push) {
+    if (cats.indexOf(cat) === -1) cat = "all";
+    buttons.forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.worksCat === cat));
+    });
+    cards.forEach(function (card) {
+      card.hidden = !(cat === "all" || card.dataset.worksCategory === cat);
+    });
+    if (grid) grid.hidden = cat === "columns";
+    if (heading) heading.hidden = cat === "columns";
+    if (topics) topics.hidden = !(cat === "all" || cat === "columns");
+    if (push) {
+      var url = new URL(window.location.href);
+      if (cat === "all") url.searchParams.delete("cat");
+      else url.searchParams.set("cat", cat);
+      window.history.replaceState(null, "", url);
+    }
+  }
+  function init() {
+    topics = document.getElementById("technical-topics");
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () { apply(b.dataset.worksCat, true); });
+    });
+    apply(new URLSearchParams(window.location.search).get("cat") || "all", false);
+  }
+  // The columns section is rendered after this shortcode, so wait for it.
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+{{- end }}

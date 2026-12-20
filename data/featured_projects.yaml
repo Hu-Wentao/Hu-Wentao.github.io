@@ -1,5 +1,50 @@
 items:
+  - id: egg-dao
+    category: games
+    url: https://egg.wyatt.hu/
+    zh:
+      title: 一蛋问道
+      description: 修仙第一步，别吵醒古巨鸡。潜行摸到灵蛋，开蛋修行。
+      alt: 一蛋问道的封面：怒目圆睁的古巨鸡守着一枚灵蛋
+    en:
+      title: Egg Dao
+      description: Sneak past the giant hen, claim the spirit egg, and start cultivating.
+      alt: Cover art for Egg Dao, a giant hen guarding a glowing spirit egg
+  - id: deadfall
+    category: games
+    url: https://deadfall.wyatt.hu/
+    zh:
+      title: 逆潮夺城
+      description: 在尸潮中搜刮、升级，决定什么时候撤离。
+      alt: 逆潮夺城的封面：末日防线上的战士与尸潮
+    en:
+      title: Against the Tide
+      description: Scavenge, upgrade, and decide when to extract as the horde closes in.
+      alt: Cover art for Against the Tide, a soldier holding the line against the horde
+  - id: wildspeed
+    category: games
+    url: https://wildspeed.wyatt.hu/
+    zh:
+      title: 旷野时速
+      description: 遥控越野车泥地竞速，抄近道抢时间。
+      alt: 旷野时速的封面：红色遥控越野车在山地泥道上飞驰
+    en:
+      title: Wild Speed RC
+      description: An RC off-road time trial — take the shortcut, beat the clock.
+      alt: Cover art for Wild Speed RC, a red RC buggy racing a mountain dirt track
+  - id: whale
+    category: games
+    url: https://whale.wyatt.hu/
+    zh:
+      title: 韭菜战士鲸鱼娘
+      description: 在 K 线浪潮里陪鲸鱼娘做交易决策的轻松小游戏。
+      alt: 韭菜战士鲸鱼娘的封面：抱着笔记本的鲸鱼娘与 K 线
+    en:
+      title: Whale Trader
+      description: A light trading game — ride the candlestick waves with Whale Girl.
+      alt: Cover art for Whale Trader, Whale Girl with a laptop and candlestick charts
   - id: bird-hands
+    category: apps
     url: https://birdhands.frely.cloud/
     zh:
       title: Bird Hands
@@ -9,13 +54,3 @@ items:
       title: Bird Hands
       description: Give a bird photo a pair of little hands and turn it into a GIF.
       alt: The Bird Hands web tool with a sample bird photo
-  - id: deadfall
-    url: https://deadfall.wyatt.hu/
-    zh:
-      title: 逆潮夺城
-      description: 在尸潮中搜刮、升级，决定什么时候撤离。
-      alt: 逆潮夺城的游戏画面
-    en:
-      title: Against the Tide
-      description: Scavenge, upgrade, and decide when to extract as the horde closes in.
-      alt: A screenshot of Against the Tide
