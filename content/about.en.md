@@ -30,7 +30,7 @@ ShowToc: false
 <li><span class="yr">2024 · Technical co-founder</span><br><span class="what">Built a product and its stack from zero to one.</span></li>
 <li><span class="yr">2022–2024 · Construction enterprise software</span><br><span class="what">Flutter app development.</span></li>
 <li><span class="yr">2019–2022 · Data platform</span><br><span class="what">Full-stack development of the DataMa platform.</span></li>
-<li><span class="yr">2019 · IoT racing</span><br><span class="what">Race-car telemetry and monitoring software.</span></li>
+<li><span class="yr">2019 · IoT racing</span><br><span class="what">Race-car telemetry and monitoring software, built with Flutter.</span></li>
 </ul>
 
 <h2 class="about-sec">Open source</h2>

@@ -30,7 +30,7 @@ ShowToc: false
 <li><span class="yr">2024 · 技术合伙人</span><br><span class="what">从 0 到 1 搭产品与技术栈。</span></li>
 <li><span class="yr">2022–2024 · 建筑企业管理软件</span><br><span class="what">Flutter App 开发。</span></li>
 <li><span class="yr">2019–2022 · 数据平台</span><br><span class="what">DataMa 平台研发，全栈开发。</span></li>
-<li><span class="yr">2019 · IoT 赛车</span><br><span class="what">赛车数据监控软件研发。</span></li>
+<li><span class="yr">2019 · IoT 赛车</span><br><span class="what">赛车数据监控软件研发，Flutter 开发。</span></li>
 </ul>
 
 <h2 class="about-sec">开源</h2>
