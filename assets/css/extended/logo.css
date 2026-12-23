@@ -19,3 +19,16 @@
     font-weight: 400;
     opacity: 0.5;
 }
+.logo-main,
+.logo-sub {
+    text-align: left;
+}
+.header {
+    padding-top: 16px;
+}
+.nav {
+    align-items: flex-start;
+}
+.logo a {
+    padding: 4px 0 2px;
+}
