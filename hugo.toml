@@ -43,6 +43,12 @@ theme = 'PaperMod'
             pageRef = '/projects'
             weight = 25
 
+        [[languages.en.menus.main]]
+            identifier = 'about'
+            name = 'About'
+            pageRef = '/about'
+            weight = 40
+
 [markup.goldmark.extensions.passthrough]
     enable = true
 
@@ -89,3 +95,8 @@ theme = 'PaperMod'
         name = "归档"
         url = "/archives"
         weight = 30
+    [[menu.main]]
+        identifier = "about"
+        name = "关于"
+        pageRef = "/about"
+        weight = 40
