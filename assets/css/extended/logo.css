@@ -32,3 +32,16 @@
 .logo a {
     padding: 4px 0 2px;
 }
+.header {
+    position: relative;
+    z-index: 100;
+}
+.logo > a {
+    position: relative;
+    z-index: 101;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    padding: 8px 12px 8px 0;
+    margin: -4px 0 -6px;
+}
