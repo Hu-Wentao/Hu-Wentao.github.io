@@ -14,11 +14,11 @@ Wyatt Hu (胡文涛), full-stack engineer working on AI-driven development and a
 
 ## Before
 
-- **2025–2026 · Financial software** — delivery and automation for financial-institution systems.
+- **2025–2026 · Banking systems** — banking systems and app development, plus automation.
 - **2024 · Technical co-founder** — built a product and its stack from zero to one.
-- **2022–2024 · Flutter apps** — cross-platform mobile development and store releases.
-- **2019–2022 · Full-stack systems** — web systems end to end: frontend, backend, deployment, ops.
-- **2019 · Started out** — first engineering job.
+- **2022–2024 · Construction enterprise software** — Flutter app development.
+- **2019–2022 · Data platform** — full-stack development of the DataMa platform.
+- **2019 · IoT racing** — race-car telemetry and monitoring software.
 
 ## Open source
 
