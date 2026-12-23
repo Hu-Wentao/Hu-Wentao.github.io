@@ -1,4 +1,26 @@
 items:
+  - id: frely
+    category: apps
+    url: https://frely.cloud/
+    zh:
+      title: Frely
+      description: 你的 Agent 管理者：把任务交给 Dot、Duet 或自己的 Agent，在自己的电脑上把工作流变成可分享的 Workshop。
+      alt: Frely 官网首页：Your agent manager
+    en:
+      title: Frely
+      description: Your agent manager — hand tasks to Dot, Duet, or your own agent, and turn a workflow on your computer into a shareable Workshop.
+      alt: Frely homepage — Your agent manager
+  - id: zenquant-lab
+    category: apps
+    url: https://lab.wyatt.hu/
+    zh:
+      title: ZenQuant Lab
+      description: 链上永续行情实验室：浏览器直连 Hyperliquid / Aster，公式、画线与收藏都存在本地。
+      alt: ZenQuant Lab 的 ETH/USDC 永续行情页
+    en:
+      title: ZenQuant Lab
+      description: An on-chain perpetuals lab — your browser connects directly to Hyperliquid / Aster; formulas, drawings, and favorites stay local.
+      alt: ZenQuant Lab ETH/USDC perpetual chart page
   - id: egg-dao
     category: games
     url: https://egg.wyatt.hu/
@@ -43,6 +65,17 @@ items:
       title: Whale Trader
       description: A light trading game — ride the candlestick waves with Whale Girl.
       alt: Cover art for Whale Trader, Whale Girl with a laptop and candlestick charts
+  - id: cat-rps
+    category: games
+    url: https://cat-rps.pages.dev/
+    zh:
+      title: 南北豆
+      description: 猫叫对战：两只猫对峙，猫叫配对联机，单机也能打。
+      alt: 南北豆主菜单：两只猫对峙
+    en:
+      title: Nanbeidou
+      description: Cat-call duels — two cats face off, pair up by meowing, or play solo.
+      alt: Nanbeidou main menu with two cats facing off
   - id: bird-hands
     category: apps
     url: https://birdhands.frely.cloud/

@@ -1,10 +1,9 @@
 {{- $en := eq .Page.Language.Lang "en" -}}
 {{- $isHome := .Page.IsHome -}}
-<section class="{{ if $isHome }}project-index{{ else }}project-showcase{{ end }}"{{ if $isHome }} aria-label="{{ cond $en "Works" "作品" }}"{{ else }} id="apps-games" aria-labelledby="apps-games-title" data-works-showcase{{ end }}>
+<section class="{{ if $isHome }}project-index{{ else }}project-showcase{{ end }}"{{ if $isHome }} aria-label="{{ cond $en "Works" "作品" }}"{{ else }} id="apps-games" aria-label="{{ cond $en "Works list" "作品列表" }}" data-works-showcase{{ end }}>
   {{- if $isHome }}
   <h2>{{ cond $en "Works" "作品" }}</h2>
   {{- else }}
-  <h2 id="apps-games-title">{{ cond $en "Apps & Games" "应用与游戏" }}</h2>
   <nav class="works-filter" aria-label="{{ cond $en "Filter works by category" "按分类筛选作品" }}">
     <button type="button" data-works-cat="all" aria-pressed="true">{{ cond $en "All" "全部" }}</button>
     <button type="button" data-works-cat="games" aria-pressed="false">{{ cond $en "Games" "游戏" }}</button>
