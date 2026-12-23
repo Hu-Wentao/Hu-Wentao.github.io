@@ -59,3 +59,22 @@
     #menu a { transition: none; }
     .first-entry:hover, .first-entry ~ .post-entry:hover { transform: none; }
 }
+
+/* Mobile reading: wider side margins and looser text rhythm.
+   PaperMod drops --gap to 14px under 768px, below the 16-20px
+   side-padding range commonly recommended for phone reading. */
+@media screen and (max-width: 768px) {
+    :root {
+        --gap: 20px;
+        --content-gap: 28px;
+    }
+    .post-content {
+        line-height: 1.9;
+        letter-spacing: 0.02em;
+    }
+    .post-content :is(h2, h3, h4) {
+        margin-top: 1.9em;
+        line-height: 1.4;
+    }
+    .post-content li { margin-top: 8px; }
+}
