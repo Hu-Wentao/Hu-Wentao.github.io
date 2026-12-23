@@ -233,7 +233,10 @@
   buttonTitle.className = "mobile-toc-title";
   buttonTitle.textContent = articleTitle;
   button.innerHTML = '<span class="mobile-toc-icon" aria-hidden="true"></span>';
-  button.append(buttonTitle);
+  const progress = document.createElement("span");
+  progress.className = "mobile-toc-progress";
+  progress.textContent = "0%";
+  button.append(progress, buttonTitle);
   const chevron = document.createElement("span");
   chevron.className = "mobile-toc-chevron";
   chevron.setAttribute("aria-hidden", "true");
@@ -282,7 +285,10 @@
       if (heading.getBoundingClientRect().top <= line) active = index;
     });
     buttonTitle.textContent = active >= 0 ? titleOf(headings[active]) : articleTitle;
-    button.classList.toggle("is-visible", window.scrollY > 240 || !panel.hidden);
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+    progress.textContent = `${Math.round(ratio * 100)}%`;
+    button.classList.toggle("is-visible", tocVisible || !panel.hidden);
     links.forEach((link, index) => {
       link.classList.toggle("is-active", index === active);
       if (index === active) link.setAttribute("aria-current", "location");
@@ -290,7 +296,14 @@
     });
   };
   let ticking = false;
+  let tocVisible = false;
+  let lastScrollY = window.scrollY;
   window.addEventListener("scroll", () => {
+    const delta = window.scrollY - lastScrollY;
+    if (window.scrollY <= 240) tocVisible = false;
+    else if (delta > 8) tocVisible = false;
+    else if (delta < -8) tocVisible = true;
+    if (Math.abs(delta) > 8) lastScrollY = window.scrollY;
     if (ticking) return;
     ticking = true;
     requestAnimationFrame(() => { markActive(); ticking = false; });

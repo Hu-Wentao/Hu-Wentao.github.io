@@ -208,6 +208,13 @@
         pointer-events: auto;
         transform: translateY(0);
     }
+    .mobile-toc-progress {
+        flex: none;
+        color: var(--reading-accent, currentColor);
+        font-size: 12px;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+    }
     .mobile-toc-title {
         overflow: hidden;
         text-overflow: ellipsis;
