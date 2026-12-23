@@ -1,0 +1,26 @@
+.about-hero{background:linear-gradient(145deg,var(--entry),color-mix(in srgb,var(--entry) 92%,var(--primary)));border:1px solid var(--border);border-radius:16px;padding:28px;margin:8px 0 28px}
+.about-hero .name{font-size:30px;font-weight:800;line-height:1.2;margin:0 0 6px}
+.about-hero .role{color:var(--secondary);font-size:16px;margin:0 0 14px}
+.about-hero .belief{font-size:17px;line-height:1.7;margin:0 0 18px}
+.about-pills{display:flex;flex-wrap:wrap;gap:8px}
+.about-pills a{border:1px solid var(--border);background:var(--theme);border-radius:999px;padding:6px 14px;font-size:14px;text-decoration:none;color:var(--primary)}
+.about-pills a:hover{border-color:var(--primary)}
+.about-sec{margin:34px 0 14px;font-size:21px;font-weight:800}
+.about-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.about-card{background:var(--entry);border:1px solid var(--border);border-radius:14px;padding:18px}
+.about-card h3{margin:0 0 8px;font-size:17px}
+.about-card h3 a{text-decoration:none;color:var(--primary)}
+.about-card p{margin:0;color:var(--secondary);line-height:1.65;font-size:15px}
+.about-card .tag{display:inline-block;font-size:12px;color:var(--secondary);border:1px solid var(--border);border-radius:999px;padding:2px 9px;margin-bottom:10px}
+.about-timeline{border-left:2px solid var(--border);margin:6px 0 0 8px;padding:0}
+.about-timeline li{list-style:none;position:relative;padding:0 0 20px 24px}
+.about-timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--primary);border:3px solid var(--theme)}
+.about-timeline .yr{font-weight:800;font-size:15px}
+.about-timeline .what{color:var(--secondary);line-height:1.65}
+.about-oss{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.about-oss .about-card ul{margin:0;padding:0}
+.about-oss .about-card li{list-style:none;padding:7px 0;border-top:1px dashed var(--border);font-size:14.5px;line-height:1.55;color:var(--secondary)}
+.about-oss .about-card li:first-of-type{border-top:none}
+.about-oss .about-card li a{font-weight:700;color:var(--primary);text-decoration:none}
+.about-stack{color:var(--secondary);margin-top:16px;font-size:15px}
+.about-stack b{color:var(--primary)}
