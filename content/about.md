@@ -4,7 +4,7 @@ summary: "胡文涛 / Wyatt Hu — 全栈工程师，做 AI 驱动开发与自�
 ShowToc: false
 ---
 
-胡文涛（Wyatt Hu），全栈工程师，做 AI 驱动开发与自动化。相信工具先属于个人、再长成团队。现居新加坡，独立开发中，开放合作与演示邀约。
+胡文涛（Wyatt Hu），全栈工程师，做 AI 驱动开发与自动化。相信工具先属于个人、再长成团队。独立开发中，开放合作与演示邀约。
 
 ## 在做什么
 
@@ -32,4 +32,7 @@ ShowToc: false
 ## 联系
 
 - GitHub：[github.com/Hu-Wentao](https://github.com/Hu-Wentao)
+- X：[@wyatt_coder](https://x.com/wyatt_coder)
+- TapTap：[WarriorOne（逆潮夺城）](https://www.taptap.cn/app/1086114)
+- itch.io：[hu-wentao.itch.io](https://hu-wentao.itch.io/)
 - 邮箱：[hu.wentao@outlook.com](mailto:hu.wentao@outlook.com)

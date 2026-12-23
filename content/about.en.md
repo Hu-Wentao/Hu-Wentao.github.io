@@ -4,7 +4,7 @@ summary: "Wyatt Hu — full-stack engineer building AI-driven development and au
 ShowToc: false
 ---
 
-Wyatt Hu (胡文涛), full-stack engineer working on AI-driven development and automation. I believe tools should belong to individuals first, then grow into teams. Based in Singapore, building independently, open to collaboration and demos.
+Wyatt Hu (胡文涛), full-stack engineer working on AI-driven development and automation. I believe tools should belong to individuals first, then grow into teams. Building independently, open to collaboration and demos.
 
 ## Now
 
@@ -32,4 +32,7 @@ Stack: TypeScript / Flutter / Python / AI agent tooling.
 ## Contact
 
 - GitHub: [github.com/Hu-Wentao](https://github.com/Hu-Wentao)
+- X: [@wyatt_coder](https://x.com/wyatt_coder)
+- TapTap: [WarriorOne](https://www.taptap.cn/app/1086114)
+- itch.io: [hu-wentao.itch.io](https://hu-wentao.itch.io/)
 - Email: [hu.wentao@outlook.com](mailto:hu.wentao@outlook.com)
