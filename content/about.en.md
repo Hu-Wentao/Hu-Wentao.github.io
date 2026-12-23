@@ -26,11 +26,11 @@ ShowToc: false
 
 <h2 class="about-sec">Before</h2>
 <ul class="about-timeline">
-<li><span class="yr">2025–2026 · Banking systems</span><br><span class="what">Banking systems and app development, plus automation.</span></li>
-<li><span class="yr">2024 · Technical co-founder</span><br><span class="what">Built a product and its stack from zero to one.</span></li>
-<li><span class="yr">2022–2024 · Construction enterprise software</span><br><span class="what">Flutter app development.</span></li>
-<li><span class="yr">2019–2022 · Data platform</span><br><span class="what">Full-stack development of the DataMa platform.</span></li>
-<li><span class="yr">2019 · IoT racing</span><br><span class="what">Race-car telemetry and monitoring software, built with Flutter.</span></li>
+<li><span class="yr">2025–2026 · Banking systems</span><br><span class="what">Retail/corporate banking apps and a crypto-wallet component; MVVM refactoring, CI/CD and automation.</span></li>
+<li><span class="yr">2024 · Technical co-founder</span><br><span class="what">Upgrade, deployment and operations of an enterprise stored-value card system (Java / Spring Boot / MySQL).</span></li>
+<li><span class="yr">2022–2024 · Construction enterprise software</span><br><span class="what">Flutter app for a cross-enterprise project-management SaaS for the architecture industry: IM, project stages and documents, shipped to multiple app stores.</span></li>
+<li><span class="yr">2019–2022 · Data platform</span><br><span class="what">Cross-platform client and backend for an ERP electronic-sand-table system (Flutter / Kotlin / Spring Boot / PostgreSQL).</span></li>
+<li><span class="yr">2019 · IoT racing</span><br><span class="what">Bluetooth + GPS race-car telemetry app (Flutter), with BLE OTA and live data streaming, shipped to app stores.</span></li>
 </ul>
 
 <h2 class="about-sec">Open source</h2>

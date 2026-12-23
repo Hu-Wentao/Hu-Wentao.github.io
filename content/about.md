@@ -26,11 +26,11 @@ ShowToc: false
 
 <h2 class="about-sec">做过什么</h2>
 <ul class="about-timeline">
-<li><span class="yr">2025–2026 · 银行系统</span><br><span class="what">银行系统与 App 开发，以及自动化开发。</span></li>
-<li><span class="yr">2024 · 技术合伙人</span><br><span class="what">从 0 到 1 搭产品与技术栈。</span></li>
-<li><span class="yr">2022–2024 · 建筑企业管理软件</span><br><span class="what">Flutter App 开发。</span></li>
-<li><span class="yr">2019–2022 · 数据平台</span><br><span class="what">DataMa 平台研发，全栈开发。</span></li>
-<li><span class="yr">2019 · IoT 赛车</span><br><span class="what">赛车数据监控软件研发，Flutter 开发。</span></li>
+<li><span class="yr">2025–2026 · 银行系统</span><br><span class="what">银行个人/企业 App 与加密钱包组件开发，MVVM 架构改造、CI/CD 与自动化开发。</span></li>
+<li><span class="yr">2024 · 技术合伙人</span><br><span class="what">企业充值卡管理系统升级、部署与运维（Java / Spring Boot / MySQL）。</span></li>
+<li><span class="yr">2022–2024 · 建筑企业管理软件</span><br><span class="what">建筑设计行业跨企业项目管理 SaaS 的 Flutter App：即时通讯、项目阶段与资料管理，上架多家应用商店。</span></li>
+<li><span class="yr">2019–2022 · 数据平台</span><br><span class="what">ERP 电子沙盘跨平台客户端与后端开发（Flutter / Kotlin / Spring Boot / PostgreSQL）。</span></li>
+<li><span class="yr">2019 · IoT 赛车</span><br><span class="what">基于蓝牙与 GPS 的赛车数据监控 App（Flutter），含蓝牙 OTA 与实时数据回传，上架应用商店。</span></li>
 </ul>
 
 <h2 class="about-sec">开源</h2>
