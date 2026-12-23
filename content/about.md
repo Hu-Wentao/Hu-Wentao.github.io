@@ -26,11 +26,14 @@ ShowToc: false
 
 <h2 class="about-sec">做过什么</h2>
 <ul class="about-timeline">
-<li><span class="yr">2025–2026 · 银行 App 与加密钱包</span><br><span class="what">银行个人/企业 App 与加密钱包组件开发，MVVM 架构改造、CI/CD 与自动化开发。</span></li>
-<li><span class="yr">2024 · 企业充值卡管理系统</span><br><span class="what">系统升级、部署与运维（Java / Spring Boot / MySQL）。</span></li>
-<li><span class="yr">2022–2024 · 企业项目管理软件</span><br><span class="what">跨企业项目管理 SaaS 的 Flutter App：即时通讯、项目阶段与资料管理，上架多家应用商店。</span></li>
-<li><span class="yr">2019–2022 · ERP 电子沙盘</span><br><span class="what">跨平台客户端与后端开发（Flutter / Kotlin / Spring Boot / PostgreSQL）。</span></li>
-<li><span class="yr">2019 · 赛车数据监控 App</span><br><span class="what">基于蓝牙与 GPS 的赛车数据监控 App（Flutter），含蓝牙 OTA 与实时数据回传，上架应用商店。</span></li>
+<li><span class="yr">2026</span><ul class="about-sub"><li><b>银行 App 与加密钱包</b> — 个人/企业银行 App 与加密钱包组件开发，MVVM 架构改造、CI/CD 与自动化开发</li></ul></li>
+<li><span class="yr">2025</span><ul class="about-sub"><li><b>银行 App 与加密钱包</b> — 多家银行 App 升级改造，模块化分包与性能优化</li></ul></li>
+<li><span class="yr">2024</span><ul class="about-sub"><li><b>企业充值卡管理系统</b> — 系统升级、部署与运维（Java / Spring Boot / MySQL）</li><li><b>企业项目管理软件</b> — 跨企业项目管理 SaaS 的 Flutter App，上架多家应用商店</li></ul></li>
+<li><span class="yr">2023</span><ul class="about-sub"><li><b>企业项目管理软件</b> — 即时通讯、项目阶段与资料管理，移动端架构与状态管理</li></ul></li>
+<li><span class="yr">2022</span><ul class="about-sub"><li><b>企业项目管理软件</b> — Flutter 构建安卓与 iOS 客户端</li><li><b>ERP 电子沙盘</b> — 跨平台客户端与后端开发</li></ul></li>
+<li><span class="yr">2021</span><ul class="about-sub"><li><b>ERP 电子沙盘</b> — 跨平台客户端设计与开发，参与早期后端（Flutter / Kotlin / Spring Boot / PostgreSQL）</li></ul></li>
+<li><span class="yr">2020</span><ul class="about-sub"><li><b>ERP 电子沙盘</b> — 跨平台客户端与后端开发</li></ul></li>
+<li><span class="yr">2019</span><ul class="about-sub"><li><b>ERP 电子沙盘</b> — 全栈开发</li><li><b>赛车数据监控 App</b> — 蓝牙 + GPS 赛车数据监控（Flutter），蓝牙 OTA 与实时回传，上架应用商店</li></ul></li>
 </ul>
 
 <h2 class="about-sec">开源</h2>
