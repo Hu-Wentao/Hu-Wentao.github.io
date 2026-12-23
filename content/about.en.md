@@ -26,11 +26,14 @@ ShowToc: false
 
 <h2 class="about-sec">Before</h2>
 <ul class="about-timeline">
-<li><span class="yr">2025–2026 · Banking apps & crypto wallet</span><br><span class="what">Retail/corporate banking apps and a crypto-wallet component; MVVM refactoring, CI/CD and automation.</span></li>
-<li><span class="yr">2024 · Enterprise stored-value card system</span><br><span class="what">System upgrade, deployment and operations (Java / Spring Boot / MySQL).</span></li>
-<li><span class="yr">2022–2024 · Enterprise project-management software</span><br><span class="what">Flutter app for a cross-enterprise project-management SaaS: IM, project stages and documents, shipped to multiple app stores.</span></li>
-<li><span class="yr">2019–2022 · ERP electronic sand table</span><br><span class="what">Cross-platform client and backend (Flutter / Kotlin / Spring Boot / PostgreSQL).</span></li>
-<li><span class="yr">2019 · Race-car telemetry app</span><br><span class="what">Bluetooth + GPS race-car telemetry app (Flutter), with BLE OTA and live data streaming, shipped to app stores.</span></li>
+<li><span class="yr">2026</span><ul class="about-sub"><li><b>Banking apps & crypto wallet</b> — Retail/corporate banking apps and a crypto-wallet component; MVVM refactoring, CI/CD and automation</li></ul></li>
+<li><span class="yr">2025</span><ul class="about-sub"><li><b>Banking apps & crypto wallet</b> — Upgrades of several banking apps; modular packaging and performance work</li></ul></li>
+<li><span class="yr">2024</span><ul class="about-sub"><li><b>Enterprise stored-value card system</b> — System upgrade, deployment and operations (Java / Spring Boot / MySQL)</li><li><b>Enterprise project-management software</b> — Flutter app for a cross-enterprise project-management SaaS, shipped to multiple app stores</li></ul></li>
+<li><span class="yr">2023</span><ul class="about-sub"><li><b>Enterprise project-management software</b> — IM, project stages and documents; mobile architecture and state management</li></ul></li>
+<li><span class="yr">2022</span><ul class="about-sub"><li><b>Enterprise project-management software</b> — Flutter clients for Android and iOS</li><li><b>ERP electronic sand table</b> — Cross-platform client and backend</li></ul></li>
+<li><span class="yr">2021</span><ul class="about-sub"><li><b>ERP electronic sand table</b> — Cross-platform client design and development, early backend work (Flutter / Kotlin / Spring Boot / PostgreSQL)</li></ul></li>
+<li><span class="yr">2020</span><ul class="about-sub"><li><b>ERP electronic sand table</b> — Cross-platform client and backend</li></ul></li>
+<li><span class="yr">2019</span><ul class="about-sub"><li><b>ERP electronic sand table</b> — Full-stack development</li><li><b>Race-car telemetry app</b> — Bluetooth + GPS race-car telemetry (Flutter), BLE OTA and live streaming, shipped to app stores</li></ul></li>
 </ul>
 
 <h2 class="about-sec">Open source</h2>
@@ -59,12 +62,6 @@ ShowToc: false
 <div class="about-card"><span class="tag">Essay</span><h3><a href="/posts/ai-driven-development-opportunity-dilemma/">Why monopolists can't build new things</a></h3><p>The dilemma of AI-driven development (Chinese).</p></div>
 <div class="about-card"><span class="tag">Posts</span><h3><a href="/en/posts/">All posts</a></h3><p>Works and thoughts. Subscribe via <a href="/en/index.xml">RSS</a>.</p></div>
 </div>
-
-<h2 class="about-sec">Education &amp; awards</h2>
-<ul class="about-timeline">
-<li><span class="yr">2018–2022 · Hefei University</span><br><span class="what">B.S. in Information Management and Information Systems. Self-taught programming ahead of the curriculum; led the software development lab and its competition teams.</span></li>
-<li><span class="yr">Awards</span><br><span class="what">National bronze, 10th China College Students' Service Outsourcing Innovation &amp; Entrepreneurship Competition (team lead) · Anhui first prize, 11th edition · Anhui silver, Internet+ ×2 · Lanqiao Cup provincial prize (Java)</span></li>
-</ul>
 
 <h2 class="about-sec">Skills</h2>
 <p class="about-stack"><b>Mobile</b> Flutter / Dart, Android (Kotlin / Java), app-store releases<br>

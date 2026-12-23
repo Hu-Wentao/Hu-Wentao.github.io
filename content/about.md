@@ -63,12 +63,6 @@ ShowToc: false
 <div class="about-card"><span class="tag">文章</span><h3><a href="/posts/">全部文章</a></h3><p>作品与思考，都在这里。可通过 <a href="/index.xml">RSS</a> 订阅。</p></div>
 </div>
 
-<h2 class="about-sec">教育与荣誉</h2>
-<ul class="about-timeline">
-<li><span class="yr">2018–2022 · 合肥大学</span><br><span class="what">信息管理与信息系统，本科。提前自学编程课程，任软件开发实验室负责人，带队参加创新创业比赛。</span></li>
-<li><span class="yr">荣誉奖项</span><br><span class="what">第十届中国大学生服务外包创新创业大赛全国铜奖（组长）· 第十一届安徽省一等奖 · 「互联网+」安徽省银奖 ×2 · 蓝桥杯 Java 组省奖</span></li>
-</ul>
-
 <h2 class="about-sec">技能</h2>
 <p class="about-stack"><b>移动</b> Flutter / Dart、Android（Kotlin / Java）、应用上架<br>
 <b>后端</b> Python（FastAPI / Django）、Java（Spring Boot）、PostgreSQL / MySQL / MongoDB<br>

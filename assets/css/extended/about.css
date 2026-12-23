@@ -27,3 +27,7 @@
 .about-oss .about-card li a{font-weight:700;color:var(--primary);text-decoration:none}
 .about-stack{color:var(--secondary);margin-top:16px;font-size:15px}
 .about-stack b{color:var(--primary)}
+.about-sub{margin:6px 0 0;padding:0}
+.about-sub li{list-style:none;padding:3px 0;color:var(--secondary);line-height:1.65;font-size:15px}
+.about-sub li b{color:var(--primary);font-weight:700}
+.about-sub li::before{content:"– ";color:var(--secondary)}
