@@ -26,7 +26,7 @@ ShowToc: false
 
 <h2 class="about-sec">Before</h2>
 <ul class="about-timeline">
-<li><span class="yr">2026</span><ul class="about-sub"><li><b>Banking apps & crypto wallet</b> — Retail/corporate banking apps and a crypto-wallet component; MVVM refactoring, CI/CD and automation</li></ul></li>
+<li><span class="yr">2026</span><ul class="about-sub"><li><b>Frely / AI-driven development</b> — One command connects your computer to AI; AI-driven games and automation tools</li><li><b>Banking apps & crypto wallet</b> — Retail/corporate banking apps and a crypto-wallet component; MVVM refactoring, CI/CD and automation</li></ul></li>
 <li><span class="yr">2025</span><ul class="about-sub"><li><b>Banking apps & crypto wallet</b> — Upgrades of several banking apps; modular packaging and performance work</li></ul></li>
 <li><span class="yr">2024</span><ul class="about-sub"><li><b>Enterprise stored-value card system</b> — System upgrade, deployment and operations (Java / Spring Boot / MySQL)</li><li><b>Enterprise project-management software</b> — Flutter app for a cross-enterprise project-management SaaS, shipped to multiple app stores</li></ul></li>
 <li><span class="yr">2023</span><ul class="about-sub"><li><b>Enterprise project-management software</b> — IM, project stages and documents; mobile architecture and state management</li></ul></li>

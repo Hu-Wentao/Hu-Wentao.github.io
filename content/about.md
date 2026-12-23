@@ -26,7 +26,7 @@ ShowToc: false
 
 <h2 class="about-sec">做过什么</h2>
 <ul class="about-timeline">
-<li><span class="yr">2026</span><ul class="about-sub"><li><b>银行 App 与加密钱包</b> — 个人/企业银行 App 与加密钱包组件开发，MVVM 架构改造、CI/CD 与自动化开发</li></ul></li>
+<li><span class="yr">2026</span><ul class="about-sub"><li><b>Frely / AI 驱动开发</b> — 一条命令，把你的电脑接给 AI；AI 驱动游戏开发与自动化工具</li><li><b>银行 App 与加密钱包</b> — 个人/企业银行 App 与加密钱包组件开发，MVVM 架构改造、CI/CD 与自动化开发</li></ul></li>
 <li><span class="yr">2025</span><ul class="about-sub"><li><b>银行 App 与加密钱包</b> — 多家银行 App 升级改造，模块化分包与性能优化</li></ul></li>
 <li><span class="yr">2024</span><ul class="about-sub"><li><b>企业充值卡管理系统</b> — 系统升级、部署与运维（Java / Spring Boot / MySQL）</li><li><b>企业项目管理软件</b> — 跨企业项目管理 SaaS 的 Flutter App，上架多家应用商店</li></ul></li>
 <li><span class="yr">2023</span><ul class="about-sub"><li><b>企业项目管理软件</b> — 即时通讯、项目阶段与资料管理，移动端架构与状态管理</li></ul></li>
