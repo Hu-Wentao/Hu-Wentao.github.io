@@ -49,6 +49,9 @@ theme = 'PaperMod'
             pageRef = '/about'
             weight = 40
 
+[markup.goldmark.renderer]
+    unsafe = true
+
 [markup.goldmark.extensions.passthrough]
     enable = true
 
