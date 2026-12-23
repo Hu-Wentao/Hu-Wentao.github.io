@@ -11,3 +11,11 @@
     opacity: 0.65;
     white-space: nowrap;
 }
+.logo-brand {
+    font-weight: 600;
+    opacity: 0.78;
+}
+.logo-brand-sep {
+    font-weight: 400;
+    opacity: 0.5;
+}

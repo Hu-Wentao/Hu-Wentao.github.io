@@ -28,7 +28,7 @@
                 {{- else if hasPrefix site.Params.label.iconSVG "<svg" }}
                     {{ site.Params.label.iconSVG | safeHTML }}
                 {{- end -}}
-                <span class="logo-main">{{- $label_text -}}</span>
+                <span class="logo-main">{{- $label_text -}}{{- with site.Params.label.brand }} <span class="logo-brand-sep">·</span> <span class="logo-brand">{{ . }}</span>{{- end }}</span>
             {{- with site.Params.label.subtext }}
             <span class="logo-sub">{{ . }}</span>
             {{- end }}
