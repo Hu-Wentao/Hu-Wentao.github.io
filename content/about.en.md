@@ -9,12 +9,12 @@ ShowToc: false
 <p class="name">Wyatt Hu · 胡文涛</p>
 <p class="role">Full-stack engineer · AI-driven development & automation · Building independently, open to collaboration and demos</p>
 <p class="belief">Tools should belong to individuals first, then grow into teams. Let people with experience turn it into products with AI.</p>
-<div class="about-pills">
-<a href="https://github.com/Hu-Wentao">GitHub</a>
-<a href="https://x.com/wyatt_coder">X @wyatt_coder</a>
-<a href="mailto:hu.wentao@outlook.com">hu.wentao@outlook.com</a>
-<a href="/en/index.xml">RSS</a>
-</div>
+<nav class="about-links">
+<a href="https://github.com/Hu-Wentao"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span>GitHub</span></a>
+<a href="https://x.com/wyatt_coder"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.89-6.4L6.47 22H3.34l7.24-8.28L2.4 2h6.4l4.42 5.85L18.9 2Zm-1.1 18.1h1.73L7.86 3.8H6.01L17.8 20.1Z"/></svg><span>@wyatt_coder</span></a>
+<a href="mailto:hu.wentao@outlook.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5Zm2.3.3L12 11l7.7-5.7H4.3ZM20 7.6l-8 5.9-8-5.9V19h16V7.6Z"/></svg><span>hu.wentao@outlook.com</span></a>
+<a href="/en/index.xml"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56ZM4 10.1v2.83a7.07 7.07 0 0 1 7.07 7.07h2.83A9.9 9.9 0 0 0 4 10.1ZM6.18 15.64a2.18 2.18 0 1 0 0 4.36 2.18 2.18 0 0 0 0-4.36Z"/></svg><span>RSS</span></a>
+</nav>
 </div>
 
 <h2 class="about-sec">Now</h2>
@@ -59,3 +59,16 @@ ShowToc: false
 <div class="about-card"><span class="tag">Essay</span><h3><a href="/posts/ai-driven-development-opportunity-dilemma/">Why monopolists can't build new things</a></h3><p>The dilemma of AI-driven development (Chinese).</p></div>
 <div class="about-card"><span class="tag">Posts</span><h3><a href="/en/posts/">All posts</a></h3><p>Works and thoughts. Subscribe via <a href="/en/index.xml">RSS</a>.</p></div>
 </div>
+
+<h2 class="about-sec">Education &amp; awards</h2>
+<ul class="about-timeline">
+<li><span class="yr">2018–2022 · Hefei University</span><br><span class="what">B.S. in Information Management and Information Systems. Self-taught programming ahead of the curriculum; led the software development lab and its competition teams.</span></li>
+<li><span class="yr">Awards</span><br><span class="what">National bronze, 10th China College Students' Service Outsourcing Innovation &amp; Entrepreneurship Competition (team lead) · Anhui first prize, 11th edition · Anhui silver, Internet+ ×2 · Lanqiao Cup provincial prize (Java)</span></li>
+</ul>
+
+<h2 class="about-sec">Skills</h2>
+<p class="about-stack"><b>Mobile</b> Flutter / Dart, Android (Kotlin / Java), app-store releases<br>
+<b>Backend</b> Python (FastAPI / Django), Java (Spring Boot), PostgreSQL / MySQL / MongoDB<br>
+<b>Web</b> TypeScript, Next.js, Prisma<br>
+<b>Data &amp; ops</b> Scraping, Pandas / Polars, Docker, CI/CD (Jenkins), Ubuntu<br>
+<b>Also</b> Solidity / Web3</p>

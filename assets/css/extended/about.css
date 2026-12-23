@@ -2,9 +2,12 @@
 .about-hero .name{font-size:30px;font-weight:800;line-height:1.2;margin:0 0 6px}
 .about-hero .role{color:var(--secondary);font-size:16px;margin:0 0 14px}
 .about-hero .belief{font-size:17px;line-height:1.7;margin:0 0 18px}
-.about-pills{display:flex;flex-wrap:wrap;gap:8px}
-.about-pills a{border:1px solid var(--border);background:var(--theme);border-radius:999px;padding:6px 14px;font-size:14px;text-decoration:none;color:var(--primary)}
-.about-pills a:hover{border-color:var(--primary)}
+.about-links{display:flex;flex-wrap:wrap;gap:10px 26px;border-top:1px solid var(--border);padding-top:16px}
+.about-links a{display:inline-flex;align-items:center;gap:7px;font-size:14.5px;color:var(--secondary);text-decoration:none;transition:color .15s}
+.about-links a svg{width:16px;height:16px;fill:currentColor;flex:none}
+.about-links a:hover{color:var(--primary)}
+.about-links a span{border-bottom:1px solid transparent}
+.about-links a:hover span{border-bottom-color:currentColor}
 .about-sec{margin:34px 0 14px;font-size:21px;font-weight:800}
 .about-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
 .about-card{background:var(--entry);border:1px solid var(--border);border-radius:14px;padding:18px}
