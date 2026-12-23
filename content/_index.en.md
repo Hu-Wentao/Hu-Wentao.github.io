@@ -1,4 +1,2 @@
 ---
 ---
-
-{{< featured-projects >}}
