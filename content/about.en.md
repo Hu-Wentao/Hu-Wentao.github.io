@@ -26,11 +26,11 @@ ShowToc: false
 
 <h2 class="about-sec">Before</h2>
 <ul class="about-timeline">
-<li><span class="yr">2025–2026 · Banking systems</span><br><span class="what">Retail/corporate banking apps and a crypto-wallet component; MVVM refactoring, CI/CD and automation.</span></li>
-<li><span class="yr">2024 · Technical co-founder</span><br><span class="what">Upgrade, deployment and operations of an enterprise stored-value card system (Java / Spring Boot / MySQL).</span></li>
-<li><span class="yr">2022–2024 · Construction enterprise software</span><br><span class="what">Flutter app for a cross-enterprise project-management SaaS for the architecture industry: IM, project stages and documents, shipped to multiple app stores.</span></li>
-<li><span class="yr">2019–2022 · Data platform</span><br><span class="what">Cross-platform client and backend for an ERP electronic-sand-table system (Flutter / Kotlin / Spring Boot / PostgreSQL).</span></li>
-<li><span class="yr">2019 · IoT racing</span><br><span class="what">Bluetooth + GPS race-car telemetry app (Flutter), with BLE OTA and live data streaming, shipped to app stores.</span></li>
+<li><span class="yr">2025–2026 · Banking apps & crypto wallet</span><br><span class="what">Retail/corporate banking apps and a crypto-wallet component; MVVM refactoring, CI/CD and automation.</span></li>
+<li><span class="yr">2024 · Enterprise stored-value card system</span><br><span class="what">System upgrade, deployment and operations (Java / Spring Boot / MySQL).</span></li>
+<li><span class="yr">2022–2024 · Enterprise project-management software</span><br><span class="what">Flutter app for a cross-enterprise project-management SaaS: IM, project stages and documents, shipped to multiple app stores.</span></li>
+<li><span class="yr">2019–2022 · ERP electronic sand table</span><br><span class="what">Cross-platform client and backend (Flutter / Kotlin / Spring Boot / PostgreSQL).</span></li>
+<li><span class="yr">2019 · Race-car telemetry app</span><br><span class="what">Bluetooth + GPS race-car telemetry app (Flutter), with BLE OTA and live data streaming, shipped to app stores.</span></li>
 </ul>
 
 <h2 class="about-sec">Open source</h2>
