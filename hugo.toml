@@ -1,7 +1,7 @@
 baseURL = 'https://wyatt.hu/'
 defaultContentLanguage = 'zh'
 defaultContentLanguageInSubdir = false
-title = '低熵工程'
+title = '低熵工程 · Wyatifacts'
 theme = 'PaperMod'
 
 [taxonomies]
@@ -17,13 +17,14 @@ theme = 'PaperMod'
     [languages.en]
         label = 'English'
         locale = 'en-US'
-        title = 'Low-Entropy Engineering'
+        title = "Wyatifacts — Wyatt's Artifacts · Low-Entropy Engineering"
         weight = 2
         [languages.en.params]
             contentLanguage = 'en'
             languageName = 'English'
             [languages.en.params.label]
-                text = "Low-Entropy Engineering · Wyatt's Artifacts"
+                text = "Wyatifacts"
+                subtext = "Wyatt's Artifacts · Low-Entropy Engineering"
         [[languages.en.menus.main]]
             identifier = 'posts'
             name = 'Posts'
@@ -59,7 +60,8 @@ theme = 'PaperMod'
     languageName = "Chinese"
     contentLanguage = "zh"
     [params.label]
-        text = "低熵工程 · Wyatt’s Artifacts"
+        text = "Wyatifacts"
+        subtext = "低熵工程 · Wyatt’s Artifacts"
     [[params.author]]
         name = "Hu Wentao"
         email = "hu.wentao@outlook.com"

@@ -28,7 +28,10 @@
                 {{- else if hasPrefix site.Params.label.iconSVG "<svg" }}
                     {{ site.Params.label.iconSVG | safeHTML }}
                 {{- end -}}
-                {{- $label_text -}}
+                <span class="logo-main">{{- $label_text -}}</span>
+            {{- with site.Params.label.subtext }}
+            <span class="logo-sub">{{ . }}</span>
+            {{- end }}
             </a>
             {{- end }}
             <div class="logo-switches">
