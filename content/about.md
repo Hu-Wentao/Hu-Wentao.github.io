@@ -8,7 +8,7 @@ ShowToc: false
 
 ## 在做什么
 
-- **[Frely](https://frely.cloud/)** — 你的 Agent 管家：让 ChatGPT、Claude 等 AI 在自己的电脑和浏览器上干活、调用专家 Agent，把跑通的工作流变成可接单的 Workshop；分享范围私有 / 团队 / 公开三档，所有权归创造者。命令行版 [Frely CLI](https://cli.frely.cloud/)。
+- **[Frely](https://frely.cloud/)** — 你的 Agent 管家，让 AI 在自己的电脑上干活。
 - **[ZenQuant Lab](https://lab.wyatt.hu/)** — 行情与策略实验室，浏览器直连市场数据。
 - **AI 驱动游戏开发** — 一蛋问道、逆潮夺城、旷野时速、南北豆等小游戏，Web / 抖音小站 / TapTap 多渠道发布，见[作品页](/projects/)。
 
