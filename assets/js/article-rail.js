@@ -228,7 +228,16 @@
   button.setAttribute("aria-expanded", "false");
   button.setAttribute("aria-controls", "mobile-toc-panel");
   button.setAttribute("aria-label", "打开文章目录");
-  button.innerHTML = '<span class="mobile-toc-icon" aria-hidden="true"></span>目录';
+  const articleTitle = document.querySelector(".post-title")?.textContent.trim() || "";
+  const buttonTitle = document.createElement("span");
+  buttonTitle.className = "mobile-toc-title";
+  buttonTitle.textContent = articleTitle;
+  button.innerHTML = '<span class="mobile-toc-icon" aria-hidden="true"></span>';
+  button.append(buttonTitle);
+  const chevron = document.createElement("span");
+  chevron.className = "mobile-toc-chevron";
+  chevron.setAttribute("aria-hidden", "true");
+  button.appendChild(chevron);
 
   const panel = document.createElement("nav");
   panel.id = "mobile-toc-panel";
@@ -254,7 +263,7 @@
     panel.hidden = !open;
     button.setAttribute("aria-expanded", String(open));
     button.setAttribute("aria-label", open ? "关闭文章目录" : "打开文章目录");
-    if (open) markActive();
+    markActive();
   };
   button.addEventListener("click", () => setOpen(panel.hidden));
   document.addEventListener("click", (event) => {
@@ -268,10 +277,12 @@
 
   const markActive = () => {
     const line = Math.min(180, window.innerHeight * 0.28);
-    let active = 0;
+    let active = -1;
     headings.forEach((heading, index) => {
       if (heading.getBoundingClientRect().top <= line) active = index;
     });
+    buttonTitle.textContent = active >= 0 ? titleOf(headings[active]) : articleTitle;
+    button.classList.toggle("is-visible", window.scrollY > 240 || !panel.hidden);
     links.forEach((link, index) => {
       link.classList.toggle("is-active", index === active);
       if (index === active) link.setAttribute("aria-current", "location");
@@ -280,10 +291,11 @@
   };
   let ticking = false;
   window.addEventListener("scroll", () => {
-    if (ticking || panel.hidden) return;
+    if (ticking) return;
     ticking = true;
     requestAnimationFrame(() => { markActive(); ticking = false; });
   }, { passive: true });
 
   document.body.append(button, panel);
+  markActive();
 })();
