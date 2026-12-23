@@ -8,7 +8,7 @@ Wyatt Hu (胡文涛), full-stack engineer working on AI-driven development and a
 
 ## Now
 
-- **[Frely](https://frely.cloud/)** — your agent manager: let AI work on your own computer.
+- **[Frely](https://frely.cloud/)** — one command connects your computer to AI.
 - **[ZenQuant Lab](https://lab.wyatt.hu/)** — a market-data and strategy lab that talks to exchanges directly from the browser.
 - **AI-driven game development** — Egg Dao, Against the Tide, Wild Speed RC, Nanbeidou and more, shipped to web, Douyin and TapTap. See [Works](/en/projects/).
 

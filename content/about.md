@@ -8,7 +8,7 @@ ShowToc: false
 
 ## 在做什么
 
-- **[Frely](https://frely.cloud/)** — 你的 Agent 管家，让 AI 在自己的电脑上干活。
+- **[Frely](https://frely.cloud/)** — 一条命令，把你的电脑接给 AI。
 - **[ZenQuant Lab](https://lab.wyatt.hu/)** — 行情与策略实验室，浏览器直连市场数据。
 - **AI 驱动游戏开发** — 一蛋问道、逆潮夺城、旷野时速、南北豆等小游戏，Web / 抖音小站 / TapTap 多渠道发布，见[作品页](/projects/)。
 
