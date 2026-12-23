@@ -204,3 +204,86 @@
   });
   updateActiveHeading();
 })();
+
+/* Mobile floating table of contents: a corner button that opens a
+   jump panel. CSS shows it only where the desktop rail is hidden. */
+(() => {
+  const content = document.querySelector(".post-content");
+  const headings = content
+    ? [...content.querySelectorAll("h2[id], h3[id], h4[id]")]
+    : [];
+  if (!content || headings.length < 2) return;
+
+  const minimumLevel = Math.min(...headings.map((h) => Number(h.tagName.slice(1))));
+  const titleOf = (heading) =>
+    [...heading.childNodes]
+      .filter((node) => !(node.nodeType === Node.ELEMENT_NODE && node.classList.contains("anchor")))
+      .map((node) => node.textContent)
+      .join("")
+      .trim();
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "mobile-toc-button";
+  button.setAttribute("aria-expanded", "false");
+  button.setAttribute("aria-controls", "mobile-toc-panel");
+  button.setAttribute("aria-label", "打开文章目录");
+  button.innerHTML = '<span class="mobile-toc-icon" aria-hidden="true"></span>目录';
+
+  const panel = document.createElement("nav");
+  panel.id = "mobile-toc-panel";
+  panel.className = "mobile-toc-panel";
+  panel.setAttribute("aria-label", "文章目录");
+  panel.hidden = true;
+
+  const list = document.createElement("ol");
+  const links = headings.map((heading) => {
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = `#${encodeURIComponent(heading.id)}`;
+    link.textContent = titleOf(heading);
+    link.style.setProperty("--toc-depth", String(Number(heading.tagName.slice(1)) - minimumLevel));
+    link.addEventListener("click", () => setOpen(false));
+    item.appendChild(link);
+    list.appendChild(item);
+    return link;
+  });
+  panel.appendChild(list);
+
+  const setOpen = (open) => {
+    panel.hidden = !open;
+    button.setAttribute("aria-expanded", String(open));
+    button.setAttribute("aria-label", open ? "关闭文章目录" : "打开文章目录");
+    if (open) markActive();
+  };
+  button.addEventListener("click", () => setOpen(panel.hidden));
+  document.addEventListener("click", (event) => {
+    if (!panel.hidden && !panel.contains(event.target) && !button.contains(event.target)) {
+      setOpen(false);
+    }
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !panel.hidden) setOpen(false);
+  });
+
+  const markActive = () => {
+    const line = Math.min(180, window.innerHeight * 0.28);
+    let active = 0;
+    headings.forEach((heading, index) => {
+      if (heading.getBoundingClientRect().top <= line) active = index;
+    });
+    links.forEach((link, index) => {
+      link.classList.toggle("is-active", index === active);
+      if (index === active) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  };
+  let ticking = false;
+  window.addEventListener("scroll", () => {
+    if (ticking || panel.hidden) return;
+    ticking = true;
+    requestAnimationFrame(() => { markActive(); ticking = false; });
+  }, { passive: true });
+
+  document.body.append(button, panel);
+})();

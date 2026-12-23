@@ -165,3 +165,94 @@
         transition: none;
     }
 }
+
+/* Mobile floating TOC button + panel (desktop uses the rail). */
+.mobile-toc-button,
+.mobile-toc-panel {
+    display: none;
+}
+
+@media screen and (max-width: 1100px) {
+    .post-single > .toc {
+        display: none;
+    }
+
+    .mobile-toc-button {
+        position: fixed;
+        right: 20px;
+        bottom: 116px;
+        z-index: 95;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 48px;
+        padding: 0 18px;
+        color: var(--primary);
+        background: var(--entry);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        box-shadow: 0 8px 24px rgb(0 0 0 / 14%);
+        font: inherit;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .mobile-toc-icon {
+        position: relative;
+        width: 16px;
+        height: 2px;
+        background: currentColor;
+        border-radius: 2px;
+    }
+    .mobile-toc-icon::before,
+    .mobile-toc-icon::after {
+        position: absolute;
+        left: 0;
+        width: 16px;
+        height: 2px;
+        background: currentColor;
+        border-radius: 2px;
+        content: "";
+    }
+    .mobile-toc-icon::before { top: -6px; }
+    .mobile-toc-icon::after { top: 6px; }
+
+    .mobile-toc-panel {
+        position: fixed;
+        right: 16px;
+        bottom: 176px;
+        z-index: 96;
+        display: block;
+        width: min(340px, calc(100vw - 32px));
+        max-height: min(62vh, 560px);
+        padding: 10px;
+        overflow-y: auto;
+        background: var(--entry);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        box-shadow: 0 18px 42px rgb(0 0 0 / 18%);
+    }
+    .mobile-toc-panel[hidden] { display: none; }
+
+    .mobile-toc-panel ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+    .mobile-toc-panel a {
+        display: block;
+        padding: 11px 12px 11px calc(12px + var(--toc-depth, 0) * 18px);
+        color: var(--primary);
+        border-radius: 10px;
+        font-size: 15px;
+        line-height: 1.5;
+        text-decoration: none;
+        box-shadow: none;
+    }
+    .mobile-toc-panel a.is-active {
+        color: var(--reading-accent, currentColor);
+        background: var(--tertiary);
+        font-weight: 600;
+    }
+}
