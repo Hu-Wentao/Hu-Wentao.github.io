@@ -20,7 +20,13 @@ Wyatt Hu (胡文涛), full-stack engineer working on AI-driven development and a
 - **2019–2022 · Full-stack systems** — web systems end to end: frontend, backend, deployment, ops.
 - **2019 · Started out** — first engineering job.
 
-Open source contributions include get_it and FlowR; code lives on GitHub.
+## Open source
+
+Everything lives on [GitHub](https://github.com/Hu-Wentao); a few of mine:
+
+- **Flutter / Dart ecosystem** — [FlowR](https://github.com/Hu-Wentao/flowr) and [fr_mvvm](https://github.com/Hu-Wentao/fr_mvvm): reactive MVVM state management; [get_arch_core](https://github.com/Hu-Wentao/get_arch_core); small tools like [efficient_dio_logger](https://github.com/Hu-Wentao/efficient_dio_logger), [figma_string_extension](https://github.com/Hu-Wentao/figma_string_extension) and [hive_state](https://github.com/Hu-Wentao/hive_state); contributions upstream to get_it, drift and others.
+- **AI / agent tooling** — [skills](https://github.com/Hu-Wentao/skills): my agent skills collection; [friday](https://github.com/Hu-Wentao/friday): a personal AI assistant; [sr-modules](https://github.com/Hu-Wentao/sr-modules): ShadowRocket routing configs for Claude / OpenAI and friends.
+- **Data & automation** — [datalit](https://github.com/Hu-Wentao/datalit): a lightweight data-file manager; [event_base](https://github.com/Hu-Wentao/event_base): a time-series event recording protocol.
 
 Stack: TypeScript / Flutter / Python / AI agent tooling.
 

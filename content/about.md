@@ -20,7 +20,13 @@ ShowToc: false
 - **2019–2022 · 全栈系统** — Web 系统前后端、部署与运维一手包办。
 - **2019 · 入行** — 第一段工程工作。
 
-开源方面参与过 get_it、FlowR 等项目，代码在 GitHub。
+## 开源
+
+代码都在 [GitHub](https://github.com/Hu-Wentao)，挑几个自己的：
+
+- **Flutter / Dart 生态** — [FlowR](https://github.com/Hu-Wentao/flowr) 与 [fr_mvvm](https://github.com/Hu-Wentao/fr_mvvm)：响应式 MVVM 状态管理；[get_arch_core](https://github.com/Hu-Wentao/get_arch_core)：GetX 架构核心包；[efficient_dio_logger](https://github.com/Hu-Wentao/efficient_dio_logger)、[figma_string_extension](https://github.com/Hu-Wentao/figma_string_extension)、[hive_state](https://github.com/Hu-Wentao/hive_state) 等小工具；也给 get_it、drift 等上游项目提过代码。
+- **AI / Agent 工具** — [skills](https://github.com/Hu-Wentao/skills)：自己的 Agent Skills 集合；[friday](https://github.com/Hu-Wentao/friday)：私人定制 AI 助理；[sr-modules](https://github.com/Hu-Wentao/sr-modules)：ShadowRocket 分流配置（Claude / OpenAI 等）。
+- **数据与自动化** — [datalit](https://github.com/Hu-Wentao/datalit)：轻量数据文件管理器；[event_base](https://github.com/Hu-Wentao/event_base)：时序事件记录协议。
 
 技术栈：TypeScript / Flutter / Python / AI Agent 工具链。
 
