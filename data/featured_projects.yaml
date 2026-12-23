@@ -10,6 +10,19 @@ items:
       title: Frely
       description: Your agent manager — hand tasks to Dot, Duet, or your own agent, and turn a workflow on your computer into a shareable Workshop.
       alt: Frely homepage — Your agent manager
+  - id: frely-cli
+    category: apps
+    url: https://cli.frely.cloud/
+    articles:
+      - /posts/use-frley-mcp
+    zh:
+      title: Frely CLI
+      description: Frely 套件中的命令行产品：把你的电脑接入 Frely，让网页版 ChatGPT、Claude 和命令行 Agent 在你批准的范围内使用你的设备。
+      alt: Frely CLI 官网图：Let agents access your device from any location
+    en:
+      title: Frely CLI
+      description: The command-line product in the Frely suite — connect your computer to Frely so web ChatGPT, Claude, and shell agents can work on your device within the access you approve.
+      alt: Frely CLI site artwork — Let agents access your device from any location
   - id: zenquant-lab
     category: apps
     url: https://lab.wyatt.hu/

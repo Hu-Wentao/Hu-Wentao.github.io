@@ -32,6 +32,16 @@
         <h3>{{ $copy.title }} <span class="project-showcase-arrow" aria-hidden="true">{{ if .url }}↗{{ else }}→{{ end }}</span></h3>
       </a>
       <p>{{ $copy.description }}</p>
+      {{- with .articles }}
+      <p class="project-showcase-articles"><span>{{ cond $en "Related articles" "相关文章" }}</span>
+        {{- range . }}
+        {{- $path := . }}
+        {{- $page := site.GetPage $path }}
+        {{- if not $page }}{{ range hugo.Sites }}{{ with .GetPage $path }}{{ $page = . }}{{ end }}{{ end }}{{ end }}
+        {{- with $page }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+        {{- end }}
+      </p>
+      {{- end }}
       <p class="project-showcase-cat">{{ if eq .category "games" }}{{ cond $en "Game" "游戏" }}{{ else }}{{ cond $en "App" "应用" }}{{ end }}</p>
     </li>
     {{- end }}

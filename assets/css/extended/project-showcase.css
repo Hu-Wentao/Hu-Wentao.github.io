@@ -162,3 +162,19 @@
   font-size: .75rem;
   letter-spacing: .04em;
 }
+
+.project-showcase .project-showcase-articles {
+  margin-top: -.55rem;
+  font-size: .8125rem;
+}
+.project-showcase .project-showcase-articles span {
+  color: var(--secondary);
+  margin-right: .45rem;
+}
+.project-showcase .project-showcase-articles a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  box-shadow: none;
+}
+.project-showcase .project-showcase-articles a + a { margin-left: .6rem; }
