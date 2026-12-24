@@ -104,11 +104,6 @@ theme = 'PaperMod'
         pageRef = "/projects"
         weight = 25
     [[menu.main]]
-        identifier = "archives"
-        name = "归档"
-        url = "/archives"
-        weight = 30
-    [[menu.main]]
         identifier = "about"
         name = "关于"
         pageRef = "/about"
