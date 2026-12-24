@@ -1,6 +1,6 @@
 ---
 name: blog-publishing
-description: Draft, publish, and syndicate Hugo articles in this blog repository (wyatt.hu). Two modes with hard boundaries — Mode A (site): draft/revise/publish an article under content/posts/, verify GitHub Pages deployment and live URL. Mode B (syndication): discover newly published articles, enroll them in the external-platform queue (publishing/schedule.json), execute due Wechatsync distribution; Mode B never publishes to the site and never changes front matter. Use for 博客写稿/发布/上线, product-introduction articles, 分发队列/同步到外部平台. Hacker News stays manual-only via ../publish-hacker-news/SKILL.md after explicit user authorization.
+description: Draft, publish, and syndicate Hugo articles in this blog repository (wyatt.hu). Two modes with hard boundaries — Mode A (site): draft/revise/publish an article under content/posts/, verify GitHub Pages deployment and live URL. Mode B (syndication): discover newly published articles, enroll them in the external-platform queue (publishing/schedule.json), execute due Wechatsync distribution; Mode B never publishes to the site and never changes front matter. Use for 博客写稿/发布/上线, product-introduction articles, 分发队列/同步到外部平台. Hacker News and LessWrong stay manual-only (HN via ../publish-hacker-news/SKILL.md, LessWrong via references/lesswrong.md), each only after explicit per-article user authorization; neither ever enters the automated queue.
 ---
 
 # Blog Publishing
@@ -14,7 +14,10 @@ blur:
 - **Mode B — External syndication queue**: discovering already-published
   articles and distributing to external platforms. Mode B NEVER
   publishes to the site, never runs `pnpm publish:article`, and never
-  changes article front matter.
+  changes article front matter. Hacker News and LessWrong are optional
+  manual-only channels alongside Mode B (user decision 2026-12-24 for
+  LessWrong): never queued, never scheduled, each article needs its own
+  explicit user go-ahead.
 
 Taxonomy/frontmatter conventions apply to both modes.
 
@@ -22,9 +25,12 @@ Taxonomy/frontmatter conventions apply to both modes.
 
 - An unqualified “正式发布文章” means website publication only. Do not
   post to Juejin, X, or any external platform without explicit
-  authorization naming that platform. Hacker News is manual-only via
-  `../publish-hacker-news/SKILL.md` after explicit user authorization;
-  never route it through Wechatsync or the scheduled queue.
+  authorization naming that platform. Hacker News and LessWrong are
+  manual-only (HN via `../publish-hacker-news/SKILL.md`, LessWrong via
+  `references/lesswrong.md`) after explicit per-article user
+  authorization; never route either through Wechatsync or the queue.
+  LessWrong additionally has a strict LLM-use policy — read
+  `references/lesswrong.md` before preparing anything for it.
 - Never launch Playwright, Chromium, the in-app browser, or a separate
   browser profile for syndication. External syndication runs through
   Wechatsync MCP and the user's main Chrome only; if main-Chrome
@@ -84,7 +90,7 @@ Use `publishing/schedule.json` as the durable external-syndication plan and stat
 2. Resolve current Wechatsync targets fresh every run
    (`list_platforms` with `forceRefresh: true`; authenticated +
    `article`/`draft` capabilities, `x` special-cased, exclude
-   `zip-download`/`hacker-news`). If the list cannot be obtained,
+   `zip-download`/`hacker-news`/`lesswrong`). If the list cannot be obtained,
    stop without changing queue state.
 3. `pnpm publish:queue validate` → `discover` once → verify → `enqueue`
    → validate, commit only `publishing/schedule.json`, push — before
@@ -111,3 +117,7 @@ Use `publishing/schedule.json` as the durable external-syndication plan and stat
   boundaries, target resolution, discover/enroll, due inspection,
   scheduled workflow, external publish, blocked recovery, state
   commands.
+- `references/lesswrong.md` — read when the user asks to prepare or
+  publish to LessWrong: fit criteria, LLM-use policy, English
+  adaptation, new-account limits, GraphQL/draft-edit automation
+  boundary, ego-browser flow, result recording.
