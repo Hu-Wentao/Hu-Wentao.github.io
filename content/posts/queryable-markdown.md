@@ -5,7 +5,7 @@ draft: false
 aliases: ["/posts/make-markdown-queryable/"]
 summary: "用可验证的 mdq 契约查询和安全编辑单篇或一组 Markdown 文档"
 tags: ["AI", "Markdown", "Skill", "VibeCoding", "文档工程"]
-categories: ["Artifacts"]
+categories: ["产品"]
 artifacts: ["queryable-markdown"]
 publish:
   juejin:

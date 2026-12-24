@@ -2,6 +2,8 @@
 title: "让网页版ChatGPT读写本地文件"
 date: 2026-09-17T23:31:59+08:00
 draft: false
+tags: ["AI", "Frely", "MCP"]
+categories: ["产品"]
 ---
 
 网页版ChatGPT可以使用满血GPT-6-Astra, 但是无法读写本地文件, 编写代码.

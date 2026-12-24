@@ -4,7 +4,7 @@ date: 2026-05-05T00:00:00+08:00
 draft: true
 summary: "把分散的模型服务收束成一个稳定入口，让调用方只关心 model，而不必反复适配 provider。"
 tags: ["Python", "FastAPI", "LLM"]
-categories: ["项目"]
+categories: ["产品"]
 ---
 
 最近一段时间, 我越来越频繁地在不同模型服务之间切换. 有些请求会发到本地 `LM Studio`, 有些需要走远程 OpenAI 兼容接口, 还有一些则依赖额外的 `cli` provider。表面上看, 这只是多写几个 `base_url` 和 `api_key` 的问题, 但当调用方开始增多, 这些零散差异就会迅速变成维护成本: 客户端要知道该连哪里, 工具脚本要知道某个模型属于哪个 provider, UI 也要重复实现一套又一套连接逻辑。

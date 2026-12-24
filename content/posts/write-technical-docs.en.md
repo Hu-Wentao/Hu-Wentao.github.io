@@ -4,7 +4,7 @@ date: 2026-08-20T14:43:20+08:00
 draft: false
 summary: "Organize technical facts into clear, scannable, actionable developer documentation with prioritized rules, on-demand style guidance, and layered review"
 tags: ["AI", "Vibe Coding", "Skill", "Technical Writing", "Documentation Engineering"]
-categories: ["Artifacts"]
+categories: ["Products"]
 publish:
   autoSyndication: false
 ---

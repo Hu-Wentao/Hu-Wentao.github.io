@@ -4,7 +4,7 @@ date: 2026-08-02T00:00:00+08:00
 draft: true
 summary: "把项目部署涉及的 Caddy、Tailscale、Cloudflare、DNS 和服务暴露纳入同一条主机治理事务，明确消费项目、基础设施仓库与运行时系统的权威边界"
 tags: ["AI", "VibeCoding", "Skill", "基础设施", "运维"]
-categories: ["Artifacts"]
+categories: ["产品"]
 ---
 
 一个项目部署到服务器时，工作通常不会在应用进程启动后结束。它还需要一个域名、一条 Caddy 路由、一组 Tailscale 访问规则，可能还要修改 Cloudflare DNS。单看每个项目，这些都是部署所需的正常配置；但当多个项目共用一台主机时，它们操作的其实是同一组共享基础设施。
