@@ -1,7 +1,7 @@
 ---
 title: "About"
 date: 2026-12-23
-summary: "Wyatt Hu — full-stack engineer building AI-driven development and automation; currently building Frely."
+summary: "Wyatt Hu — full-stack engineer (FDE) building AI-driven development; currently building Frely."
 ShowToc: false
 ---
 

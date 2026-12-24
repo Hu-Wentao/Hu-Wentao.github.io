@@ -1,7 +1,7 @@
 ---
 title: "关于"
 date: 2026-12-23
-summary: "胡文涛 / Wyatt Hu — 全栈工程师，做 AI 驱动开发与自动化，正在做 Frely。"
+summary: "胡文涛 / Wyatt Hu — 全栈工程师（FDE），做 AI 驱动开发，正在做 Frely。"
 ShowToc: false
 ---
 
