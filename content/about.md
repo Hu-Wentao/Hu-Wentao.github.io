@@ -20,7 +20,7 @@ ShowToc: false
 <div class="about-cards">
 <div class="about-card"><span class="tag">产品</span><h3><a href="https://frely.cloud/">Frely</a></h3><p>一条命令，把你的电脑接给 AI。</p></div>
 <div class="about-card"><span class="tag">工具</span><h3><a href="https://lab.wyatt.hu/">ZenQuant Lab</a></h3><p>行情与策略实验室，浏览器直连市场数据。</p></div>
-<div class="about-card"><span class="tag">游戏</span><h3><a href="/projects/">AI 驱动游戏开发</a></h3><p>一蛋问道、逆潮夺城、旷野时速、南北豆等，Web / 抖音小站多渠道发布。</p></div>
+<a class="about-card" href="/projects/" style="display:block;text-decoration:none;color:inherit"><span class="tag">作品</span><h3>更多</h3><p>游戏与全部作品 →</p></a>
 </div>
 
 <h2 class="about-sec">做过什么</h2>

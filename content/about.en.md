@@ -20,7 +20,7 @@ ShowToc: false
 <div class="about-cards">
 <div class="about-card"><span class="tag">Product</span><h3><a href="https://frely.cloud/">Frely</a></h3><p>One command connects your computer to AI.</p></div>
 <div class="about-card"><span class="tag">Tool</span><h3><a href="https://lab.wyatt.hu/">ZenQuant Lab</a></h3><p>A market-data and strategy lab, straight from the browser.</p></div>
-<div class="about-card"><span class="tag">Games</span><h3><a href="/en/projects/">AI-driven game development</a></h3><p>Egg Dao, Against the Tide, Wild Speed RC, Nanbeidou and more.</p></div>
+<a class="about-card" href="/en/projects/" style="display:block;text-decoration:none;color:inherit"><span class="tag">Projects</span><h3>More</h3><p>Games and all projects →</p></a>
 </div>
 
 <h2 class="about-sec">Before</h2>
