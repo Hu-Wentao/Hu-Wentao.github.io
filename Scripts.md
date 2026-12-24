@@ -50,7 +50,7 @@ pnpm publish:article content/posts/my-post.md --dry-run
 - 仅允许在 `main` 分支执行
 - 执行前工作区必须干净
 - `pnpm publish:article` 只负责网站发布，不会向外部平台发送内容
-- 外部平台发布必须由 Codex 的 `publish-blog-article` skill 编排
+- 外部平台发布必须由 Codex 的 `blog-publishing` skill 编排
 - 掘金同步先由 Wechatsync 创建草稿，再由主 Chrome 补齐元数据并发布
 - X 使用主 Chrome 发布摘要链接帖，不走官方 API
 - Hacker News 使用独立的手动翻译发布流程，不走 Wechatsync 或自动队列
@@ -193,7 +193,7 @@ pnpm publish:queue block \
   --error "需要重新登录"
 ```
 
-`publishing` 状态用于阻止任务异常中断后的重复发布。`blocked` 状态需要人工确认后，才能再次执行 `start` 重试。队列的管理和定时执行流程由项目 Skill `$manage-blog-publishing` 约束。
+`publishing` 状态用于阻止任务异常中断后的重复发布。`blocked` 状态需要人工确认后，才能再次执行 `start` 重试。队列的管理和定时执行流程由项目 Skill `$blog-publishing` 约束。
 
 ## 本地预览
 

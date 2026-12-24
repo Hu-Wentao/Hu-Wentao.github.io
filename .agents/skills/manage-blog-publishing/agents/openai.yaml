@@ -1,4 +1,0 @@
-interface:
-  display_name: "Manage Blog Syndication"
-  short_description: "Discover new posts and queue current Wechatsync targets"
-  default_prompt: "Use $manage-blog-publishing to discover newly published blog posts, enqueue them, and distribute due work to current Wechatsync targets."

@@ -25,7 +25,7 @@ English article URL and title; it does not receive the Markdown body.
 
 ## Run Preflight
 
-1. Read `../publish-blog-article/SKILL.md` and follow its Git, deployment, live
+1. Read `../blog-publishing/SKILL.md` and follow its Git, deployment, live
    verification, and main-Chrome constraints.
 2. Resolve one source file under `content/posts/`. Require it to be tracked,
    unchanged, on `main`, and explicitly `draft: false`.
@@ -95,7 +95,7 @@ pnpm publish:article content/posts/<source>.en.md
 ```
 
 3. If unrelated changes remain under an authorized `-i` path, use the scoped
-   site-publication fallback from `publish-blog-article`; do not stash, commit,
+   site-publication fallback from `blog-publishing`; do not stash, commit,
    or discard unrelated files.
 4. Wait for the GitHub Pages deployment associated with the publication commit.
 5. Fetch the exact English canonical URL. Require a successful response, the

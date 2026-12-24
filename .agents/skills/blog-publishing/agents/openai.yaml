@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blog Publishing"
+  short_description: "Draft, publish, verify, and syndicate Hugo blog articles"
+  default_prompt: "Use $blog-publishing to draft or publish a Hugo article, or to run the external syndication queue."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Draft & Publish Blog Article"
-  short_description: "Draft, publish, and verify Hugo blog articles"
-  default_prompt: "Use $publish-blog-article to draft or publish a Hugo article and verify its structure and deployment."
