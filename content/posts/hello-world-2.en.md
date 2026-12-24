@@ -3,8 +3,7 @@ title: "Hello World #2"
 date: 2026-04-26T00:00:00+08:00
 draft: false
 summary: "From Mirror.xyz to self-hosting, how far has trustworthy history come?"
-tags: ["Web3", "Bitcoin"]
-categories: ["Essays"]
+tags: ["Essays", "Web3", "Bitcoin"]
 publish:
   autoSyndication: false
 ---

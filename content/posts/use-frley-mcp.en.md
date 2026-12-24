@@ -2,8 +2,7 @@
 title: "Let Web ChatGPT Read and Write Local Files"
 date: 2026-09-17T23:31:59+08:00
 draft: false
-tags: ["AI", "Frely", "MCP"]
-categories: ["Products"]
+tags: ["Products", "AI", "Frely", "MCP"]
 publish:
   autoSyndication: false
 ---

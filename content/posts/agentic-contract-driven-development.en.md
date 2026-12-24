@@ -3,8 +3,7 @@ title: "ACDD: Agentic contract-driven development"
 date: 2026-05-31T00:00:00+08:00
 draft: false
 summary: "A documented constraint system for AI-generated code with minimal human intervention"
-tags: ["Flutter", "FlowR", "Vibe Coding", "Skill"]
-categories: ["Products"]
+tags: ["Products", "Flutter", "FlowR", "Vibe Coding", "Skill"]
 publish:
   autoSyndication: false
 ---

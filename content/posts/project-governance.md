@@ -3,8 +3,7 @@ title: "让 AI 分清项目的现在与未来：project-governance Skill"
 date: 2026-07-14T00:00:00+08:00
 draft: true
 summary: "用需求、基线、计划、代码与测试、归档和项目级 Skill 管理项目事实，让 Agent 在长期迭代中不再把目标、现状与历史混为一谈"
-tags: ["AI", "VibeCoding", "Skill", "软件工程", "文档工程"]
-categories: ["产品"]
+tags: ["产品", "AI", "VibeCoding", "Skill", "软件工程", "文档工程"]
 ---
 
 一个项目经过几轮 Vibe Coding 之后，通常不会缺少文档。真正麻烦的是文档越来越多，却没有人能明确回答：哪一份描述当前事实，哪一份只是未来目标，哪一个测试足以证明需求已经交付，哪一份旧设计已经失去约束力。

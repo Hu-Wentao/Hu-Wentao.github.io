@@ -60,21 +60,22 @@ as a cleanup step.
 5. If the product has no command-line interface, provide the shortest equally
    immediate usable interaction under the same heading.
 
-## Taxonomy: Categories, Tags, Product Links
+## Taxonomy: Nature Tag, Topic Tags, Product Links
 
-User decision 2026-12-24. Three layers, each with one job:
+User decision 2026-12-24 (revised same day): no categories. Nature is a
+tag, enforced by gate script instead of a separate taxonomy.
 
-- **Categories mark article nature, exactly one per post**: `思考`
-  (personal thinking), `产品` (product/skill introduction), `随笔`
-  (essays). English posts use `Thinking` / `Products` / `Essays`.
-  Never invent a new category (no `Artifacts`, no `项目`); if none fits,
-  ask the user instead of adding one.
-- **Tags mark topic only** (AI, MCP, 分配, 按量付费...). Never put
-  nature words such as 产品介绍 or 个人思考 in tags. Published posts
-  must have tags.
+- **Exactly one nature tag per post**: `思考` (personal thinking),
+  `产品` (product/skill introduction), `随笔` (essays). English posts
+  use `Thinking` / `Products` / `Essays`. Never add a `categories`
+  field; never invent a new nature tag — ask the user instead.
+- **Other tags mark topic** (AI, MCP, 分配, 按量付费...). Published
+  posts must have tags.
 - **Product link**: a product article must also be listed under that
   product's `articles` in `data/featured_projects.yaml` (one product,
   many articles; the template resolves titles via `site.GetPage`).
+- Old `/categories/*` URLs redirect to the matching `/tags/*` page via
+  aliases in `content/tags/<term>/_index.md`; keep them.
 
 Gate before publishing (must pass, fix frontmatter until it does):
 

@@ -3,8 +3,7 @@ title: "第2篇 Hello World"
 date: 2026-04-26T00:00:00+08:00
 draft: false
 summary: "从 Mirror.xyz 到自托管，可信历史还有多远?"
-tags: ["Web3", "Bitcoin"]
-categories: ["随笔"]
+tags: ["随笔", "Web3", "Bitcoin"]
 ---
 
 我曾经尝试过在 `mirror.xyz` 上创建博客, 基于IPFS的永久数据留存让当时的我非常兴奋. 这似乎意味着一种仅存于极客之间的小众技术已经开始渗透进普通人的生活了. 但随着 `mirror.xyz` 迁移到 `paragraph.com`, 原博客中的大量文章完全丢失了, 所谓的‘永远’, 也不过寥寥数月。

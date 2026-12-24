@@ -3,8 +3,7 @@ title: "Queryable Markdown Skill: Reliable document queries and maintenance with
 date: 2026-07-31T19:18:21+08:00
 draft: false
 summary: "Use verifiable mdq contracts to query and safely edit one or more Markdown documents"
-tags: ["AI", "Markdown", "Skill", "Vibe Coding", "Documentation Engineering"]
-categories: ["Products"]
+tags: ["Products", "AI", "Markdown", "Skill", "Vibe Coding", "Documentation Engineering"]
 artifacts: ["queryable-markdown"]
 publish:
   autoSyndication: false

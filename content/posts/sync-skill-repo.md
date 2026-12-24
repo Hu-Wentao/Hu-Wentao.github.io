@@ -3,8 +3,7 @@ title: "把项目里的 Skill 改动安全送回源码仓库：sync-skill-repo"
 date: 2026-07-19T00:00:00+08:00
 draft: true
 summary: "通过本机源码仓库注册表、skills-lock.json、双工作区预检和单 Skill 提交，将项目内验证过的 Skill 改动安全同步回源码仓库"
-tags: ["AI", "VibeCoding", "Skill", "Git", "开发工具"]
-categories: ["产品"]
+tags: ["产品", "AI", "VibeCoding", "Skill", "Git", "开发工具"]
 ---
 
 一个可复用 Skill 安装到项目之后，真正暴露问题的地方往往不是它的源码仓库，而是实际使用它的项目。

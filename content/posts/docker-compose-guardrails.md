@@ -3,8 +3,7 @@ title: "别让一个容器拖垮整台服务器：docker-compose-guardrails Skil
 date: 2026-07-30T00:00:00+08:00
 draft: true
 summary: "为 Docker Compose 服务设置可执行的 CPU、内存和进程上限，并把构建隔离、宿主机资源保护与部署后验证纳入同一套 Agent 工作流"
-tags: ["AI", "VibeCoding", "Skill", "Docker", "运维"]
-categories: ["产品"]
+tags: ["产品", "AI", "VibeCoding", "Skill", "Docker", "运维"]
 ---
 
 一台只有 7.8 GiB 内存的服务器上，某个新部署的容器因为程序缺陷持续占用 CPU、内存和进程资源。其他服务拿不到运行所需的资源，最终整台机器上的应用都受到影响。

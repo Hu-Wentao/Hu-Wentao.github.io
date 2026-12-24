@@ -3,8 +3,7 @@ title: "如何快速消耗 Token：burn-tokens-fast Skill"
 date: 2026-07-30T00:00:00+08:00
 draft: true
 summary: "用一份结构化清单记录高 Token 消耗、低日常收益的开发活动，并区分真正的工程需求与没有明确目标的宽泛工作"
-tags: ["AI", "VibeCoding", "Skill", "Token", "开发工具"]
-categories: ["产品"]
+tags: ["产品", "AI", "VibeCoding", "Skill", "Token", "开发工具"]
 ---
 
 在 AI 辅助开发中，Token 消耗量很容易被误认为工作量，工作量又很容易被误认为工程价值。一个 Agent 可以读取整个代码库、追踪所有依赖、列出几十条风险，再生成一份结构完整的报告。这个过程会消耗大量上下文和推理资源，却不一定让产品向前推进一步。

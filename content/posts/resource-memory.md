@@ -3,8 +3,7 @@ title: "让 AI 记住你见过的资源：recall-resources Skill"
 date: 2026-08-04T00:00:00+08:00
 draft: true
 summary: "把开源项目、工作流、文章和知识从被动书签变成可被 AI 跨项目召回的个人资源记忆"
-tags: ["AI", "VibeCoding", "Skill", "知识管理", "Embedding"]
-categories: ["产品"]
+tags: ["产品", "AI", "VibeCoding", "Skill", "知识管理", "Embedding"]
 ---
 
 我们每天都会遇到值得保留的东西：一个设计漂亮的开源项目，一套可以复用的工作流，一篇解释某项政策限制的文章，或者一段暂时用不上、以后却可能解决问题的知识。

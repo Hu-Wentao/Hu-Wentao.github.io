@@ -4,8 +4,7 @@ date: 2026-07-17T00:00:00+08:00
 lastmod: 2026-07-20T00:00:00+08:00
 draft: true
 summary: "Skillcraft 是 skill-creator 的完整替代：它覆盖 Skill 的设计、初始化、验证与前向测试，并通过 Skill Config 将通用能力和项目规则安全地组合起来"
-tags: ["AI", "VibeCoding", "Skill", "软件工程", "配置管理"]
-categories: ["产品"]
+tags: ["产品", "AI", "VibeCoding", "Skill", "软件工程", "配置管理"]
 ---
 
 创建一个 Skill 并不难。写一份 `SKILL.md`，告诉 Agent 什么时候使用它、遇到任务后怎样工作，就已经可以把一段临时提示词变成可复用能力。

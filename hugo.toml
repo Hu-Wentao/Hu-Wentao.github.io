@@ -5,7 +5,6 @@ title = '低熵工程 · Wyatifacts'
 theme = 'PaperMod'
 
 [taxonomies]
-    category = 'categories'
     tag = 'tags'
     artifact = 'artifacts'
 
@@ -86,12 +85,12 @@ theme = 'PaperMod'
     [[menu.main]]
         identifier = "thinking"
         name = "思考"
-        url = "/categories/思考"
+        url = "/tags/思考"
         weight = 12
     [[menu.main]]
         identifier = "products"
         name = "产品"
-        url = "/categories/产品"
+        url = "/tags/产品"
         weight = 14
     [[menu.main]]
         identifier = "tags"

@@ -3,8 +3,7 @@ title: "ACDD：面向 Agent 的契约驱动开发"
 date: 2026-05-31T00:00:00+08:00
 draft: false
 summary: "低人工干预的文档化AI代码生成约束方案"
-tags: ["Flutter", "FlowR", "VibeCoding", "Skill"]
-categories: ["产品"]
+tags: ["产品", "Flutter", "FlowR", "VibeCoding", "Skill"]
 ---
 
 Vibe Coding在企业项目中的痛点是开发者无法放手让Agent自主工作. 想要保证质量, 就必须频繁介入AI操作行为; 想要AI自动实现, 就意味着未来要面对 AI生成的无法维护且不可理解的巨型屎山.
