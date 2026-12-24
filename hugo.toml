@@ -3,6 +3,7 @@ defaultContentLanguage = 'zh'
 defaultContentLanguageInSubdir = false
 title = '低熵工程 · Wyatifacts'
 theme = 'PaperMod'
+enableRobotsTXT = true
 
 [taxonomies]
     tag = 'tags'
@@ -19,6 +20,7 @@ theme = 'PaperMod'
         title = "Wyatifacts — Wyatt's Artifacts"
         weight = 2
         [languages.en.params]
+            description = "Wyatifacts — Wyatt Hu's artifacts: products, games and engineering notes, including Frely, ZenQuant Lab and several web games."
             contentLanguage = 'en'
             languageName = 'English'
             [languages.en.params.label]
@@ -59,6 +61,7 @@ theme = 'PaperMod'
     inline = [['\(', '\)']]
 
 [params]
+    description = "低熵工程 · Wyatifacts：Wyatt Hu 的个人站，记录产品、游戏与工程实践，包括 Frely、ZenQuant Lab 与多款网页小游戏。"
     defaultTheme = "auto"
     showReadingTime = true
     displayFullContent = false
