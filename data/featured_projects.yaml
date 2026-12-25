@@ -34,61 +34,17 @@ items:
       title: ZenQuant Lab
       description: An on-chain perpetuals lab — your browser connects directly to Hyperliquid / Aster; formulas, drawings, and favorites stay local.
       alt: ZenQuant Lab ETH/USDC perpetual chart page
-  - id: egg-dao
+  - id: game-portal
     category: games
-    url: https://egg.wyatt.hu/
+    url: https://game.wyatt.hu/
     zh:
-      title: 一蛋问道
-      description: 修仙第一步，别吵醒古巨鸡。潜行摸到灵蛋，开蛋修行。
-      alt: 一蛋问道的封面：怒目圆睁的古巨鸡守着一枚灵蛋
+      title: 游戏站
+      description: 五款网页小游戏都在这里：一蛋问道、逆潮夺城、旷野时速、韭菜战士鲸鱼娘、南北豆，打开即玩。
+      alt: 游戏站：一蛋问道的封面，怒目圆睁的古巨鸡守着一枚灵蛋
     en:
-      title: Egg Dao
-      description: Sneak past the giant hen, claim the spirit egg, and start cultivating.
-      alt: Cover art for Egg Dao, a giant hen guarding a glowing spirit egg
-  - id: deadfall
-    category: games
-    url: https://deadfall.wyatt.hu/
-    zh:
-      title: 逆潮夺城
-      description: 在尸潮中搜刮、升级，决定什么时候撤离。
-      alt: 逆潮夺城的封面：末日防线上的战士与尸潮
-    en:
-      title: Against the Tide
-      description: Scavenge, upgrade, and decide when to extract as the horde closes in.
-      alt: Cover art for Against the Tide, a soldier holding the line against the horde
-  - id: wildspeed
-    category: games
-    url: https://wildspeed.wyatt.hu/
-    zh:
-      title: 旷野时速
-      description: 遥控越野车泥地竞速，抄近道抢时间。
-      alt: 旷野时速的封面：红色遥控越野车在山地泥道上飞驰
-    en:
-      title: Wild Speed RC
-      description: An RC off-road time trial — take the shortcut, beat the clock.
-      alt: Cover art for Wild Speed RC, a red RC buggy racing a mountain dirt track
-  - id: whale
-    category: games
-    url: https://whale.wyatt.hu/
-    zh:
-      title: 韭菜战士鲸鱼娘
-      description: 在 K 线浪潮里陪鲸鱼娘做交易决策的轻松小游戏。
-      alt: 韭菜战士鲸鱼娘的封面：抱着笔记本的鲸鱼娘与 K 线
-    en:
-      title: Whale Trader
-      description: A light trading game — ride the candlestick waves with Whale Girl.
-      alt: Cover art for Whale Trader, Whale Girl with a laptop and candlestick charts
-  - id: cat-rps
-    category: games
-    url: https://cat-rps.pages.dev/
-    zh:
-      title: 南北豆
-      description: 猫叫对战：两只猫对峙，猫叫配对联机，单机也能打。
-      alt: 南北豆主菜单：两只猫对峙
-    en:
-      title: Nanbeidou
-      description: Cat-call duels — two cats face off, pair up by meowing, or play solo.
-      alt: Nanbeidou main menu with two cats facing off
+      title: Game Portal
+      description: Five web games in one place — Egg Dao, Against the Tide, Wild Speed RC, Whale Trader, and Nanbeidou. Open and play.
+      alt: Game Portal — cover art for Egg Dao, a giant hen guarding a glowing spirit egg
   - id: bird-hands
     category: apps
     url: https://birdhands.frely.cloud/
